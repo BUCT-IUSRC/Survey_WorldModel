@@ -13,7 +13,7 @@ World models connect future prediction with executable behavior. This collection
 
 **Version:** aligned with the survey manuscript `verse3.5`. **Resource update date:** October 29, 2026. Selected links were independently checked; other additions follow the supplied correction list.
 
-The collection contains all **150 numbered references** in the manuscript, including contextual surveys, technical reports, datasets, and benchmarks. Categories are non-exclusive: a method may appear in several sections when it performs several action roles.
+The collection contains **149 references** after merging the M³ and Simulus versions of the same work from the manuscript bibliography, including contextual surveys, technical reports, datasets, and benchmarks. Categories are non-exclusive: a method may appear in several sections when it performs several action roles.
 
 ## Table of Contents
 
@@ -177,7 +177,7 @@ Section III-A.2: predictive dynamics in compact, task-relevant, or object-centri
 | [54](#ref-54) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
 | [55](#ref-55) | 2026 | arXiv | **LeWorldModel** | [Leworldmodel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312) | [Project](https://le-wm.github.io/) | [Code](https://github.com/lucas-maes/le-wm) |
 | [44](#ref-44) | 2025 | Frontiers in Neurorobotics | **FOCUS** | [Focus: object-centric world models for robotic manipulation](https://doi.org/10.3389/fnbot.2025.1585386) | [Project](https://focus-manipulation.github.io/) | [Code](https://github.com/StefanoFerraro/FOCUS) |
-| [49](#ref-49) | 2025 | arXiv | **M3** | [M3: A modular world model over streams of tokens](https://arxiv.org/abs/2502.11537) | - | [Code](https://github.com/leor-c/M3) |
+| [49](#ref-49) | 2026 | arXiv | **Simulus (formerly M³)** | [Simulus: Combining Improvements in Sample-Efficient World Model Agents](https://arxiv.org/abs/2502.11537) | - | [Code](https://github.com/leor-c/Simulus) |
 
 
 
@@ -455,7 +455,7 @@ Section IV-C.3: interactive visual environments and agents trained with learned 
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [141](#ref-141) | 2020 | ICLR | **SimPLe** | [Model-Based Reinforcement Learning for Atari](https://arxiv.org/abs/1903.00374) | - | - |
+| [140](#ref-140) | 2020 | ICLR | **SimPLe** | [Model-Based Reinforcement Learning for Atari](https://arxiv.org/abs/1903.00374) | - | - |
 | [45](#ref-45) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
 | [27](#ref-27) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
 | [32](#ref-32) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
@@ -467,10 +467,10 @@ Section IV-C.3: interactive visual environments and agents trained with learned 
 | [47](#ref-47) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
 | [48](#ref-48) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
 | [136](#ref-136) | 2025 | ICLR | **GameNGen** | [Diffusion models are real-time game engines](https://arxiv.org/abs/2408.14837) | - | - |
-| [139](#ref-139) | 2025 | Report / preprint | **Genie 3** | [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | - | - |
+| [138](#ref-138) | 2025 | Report / preprint | **Genie 3** | [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | - | - |
 | [30](#ref-30) | 2026 | arXiv | **Infinite Worlds** | [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534) | [Project](https://technology.robbyant.com/lingbot-world-v2) | [Code](https://github.com/Robbyant/lingbot-world-v2) |
-| [138](#ref-138) | 2026 | arXiv | **Simulus** | [Simulus: combining improvements in sample-efficient world model agents](https://arxiv.org/abs/2502.11537) | - | - |
-| [140](#ref-140) | 2026 | arXiv | **HY-World 2.0** | [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268) | - | - |
+| [49](#ref-49) | 2026 | arXiv | **Simulus (formerly M³)** | [Simulus: Combining Improvements in Sample-Efficient World Model Agents](https://arxiv.org/abs/2502.11537) | - | [Code](https://github.com/leor-c/Simulus) |
+| [139](#ref-139) | 2026 | arXiv | **HY-World 2.0** | [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268) | - | - |
 
 <a id="datasets"></a>
 
@@ -533,10 +533,10 @@ Training data, policy benchmarks, and world-model evaluation suites are listed s
 | --- | --- | --- | --- | --- | --- |
 | [51](#ref-51) | **4DWorldBench** | 3D/4D generation benchmark | Visual quality, alignment, physical realism, consistency | [Source](https://arxiv.org/abs/2511.19836) | [Project](https://yeppp27.github.io/4DWorldBench.github.io/) / [Code](https://github.com/yeppp27/4dworldbench_code) |
 | [113](#ref-113) | **WorldModelBench** | Video world-model benchmark | Instruction following, common sense, physical adherence | [Source](https://arxiv.org/abs/2502.20694) | [Access](https://github.com/WorldModelBench-Team/WorldModelBench) |
-| [142](#ref-142) | **iWorld-Bench** | Interactive world-model benchmark | Action-conditioned interaction and task performance | [Source](https://proceedings.mlr.press/v306/fang26l.html) | [Access](https://huggingface.co/datasets/EmbodiedCity/iWorld-Bench-Dataset) |
-| [143](#ref-143) | **WorldRoamBench** | Open-world interactive benchmark | Long-horizon stability | [Source](https://arxiv.org/abs/2606.31672) | [Project](https://worldroam.amap.com/) |
-| [144](#ref-144) | **PlayWorld** | Agent-player benchmark | Long-horizon objectives | [Source](https://arxiv.org/abs/2608.13552) | [Access](https://github.com/hku-sail/PlayWorld) |
-| [145](#ref-145) | **Craftax** | Open-ended RL environment | Exploration, progression, and control | [Source](https://proceedings.mlr.press/v235/matthews24a.html) | [Access](https://github.com/MichaelTMatthews/Craftax) |
+| [141](#ref-141) | **iWorld-Bench** | Interactive world-model benchmark | Action-conditioned interaction and task performance | [Source](https://proceedings.mlr.press/v306/fang26l.html) | [Access](https://huggingface.co/datasets/EmbodiedCity/iWorld-Bench-Dataset) |
+| [142](#ref-142) | **WorldRoamBench** | Open-world interactive benchmark | Long-horizon stability | [Source](https://arxiv.org/abs/2606.31672) | [Project](https://worldroam.amap.com/) |
+| [143](#ref-143) | **PlayWorld** | Agent-player benchmark | Long-horizon objectives | [Source](https://arxiv.org/abs/2608.13552) | [Access](https://github.com/hku-sail/PlayWorld) |
+| [144](#ref-144) | **Craftax** | Open-ended RL environment | Exploration, progression, and control | [Source](https://proceedings.mlr.press/v235/matthews24a.html) | [Access](https://github.com/MichaelTMatthews/Craftax) |
 
 <a id="checkpoints"></a>
 
@@ -592,12 +592,12 @@ Section V discusses four connected directions: efficient and physically grounded
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [149](#ref-149) | 2026 | arXiv | **XeWorld** | [Xeworld: can actionconditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799) | - | - |
-| [147](#ref-147) | 2026 | CVPR | **RehearseVLA** | [Rehearsevla: simulated post-training for vlas with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html) | - | - |
-| [148](#ref-148) | 2026 | arXiv | **WorldSample** | [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1) | - | - |
-| [150](#ref-150) | 2026 | arXiv | **Embodied AI Safety Survey** | [Safety in embodied ai: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900) | - | - |
+| [148](#ref-148) | 2026 | arXiv | **XeWorld** | [Xeworld: can actionconditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799) | - | - |
+| [146](#ref-146) | 2026 | CVPR | **RehearseVLA** | [Rehearsevla: simulated post-training for vlas with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html) | - | - |
+| [147](#ref-147) | 2026 | arXiv | **WorldSample** | [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1) | - | - |
+| [149](#ref-149) | 2026 | arXiv | **Embodied AI Safety Survey** | [Safety in embodied ai: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900) | - | - |
 | [57](#ref-57) | 2026 | arXiv | **Planning Limits of Latent World Models** | [The planning limits of latent world models](https://arxiv.org/abs/2609.39235) | - | - |
-| [146](#ref-146) | 2024 | CVPR | **NeRF2Physics** | [Physical Property Understanding from Language-Embedded Feature Fields](https://openaccess.thecvf.com/content/CVPR2024/html/Zhai_Physical_Property_Understanding_from_Language-Embedded_Feature_Fields_CVPR_2024_paper.html) | [Project](https://ajzhai.github.io/NeRF2Physics/) | [Code](https://github.com/ajzhai/NeRF2Physics) |
+| [145](#ref-145) | 2024 | CVPR | **NeRF2Physics** | [Physical Property Understanding from Language-Embedded Feature Fields](https://openaccess.thecvf.com/content/CVPR2024/html/Zhai_Physical_Property_Understanding_from_Language-Embedded_Feature_Fields_CVPR_2024_paper.html) | [Project](https://ajzhai.github.io/NeRF2Physics/) | [Code](https://github.com/ajzhai/NeRF2Physics) |
 
 
 
@@ -605,7 +605,7 @@ Section V discusses four connected directions: efficient and physically grounded
 
 ## Reference Index
 
-The bibliography contains **150 numbered entries**, not necessarily 150 distinct works. In particular, M3 [49](#ref-49) and Simulus [138](#ref-138) share arXiv:2502.11537 under different titles/versions; both entries are retained to match the manuscript.
+The bibliography contains **149 entries** after merging M³ and Simulus into [49](#ref-49). Relative to the current verse3.5 manuscript, references [1]-[137] retain their numbers, former [138] also maps to [49], and former [139]-[150] become [138]-[149]. The manuscript bibliography and in-text citations should be updated accordingly.
 
 <a id="ref-1"></a>
 
@@ -801,7 +801,7 @@ The bibliography contains **150 numbered entries**, not necessarily 150 distinct
 
 <a id="ref-49"></a>
 
-**[49] M3** (2025, arXiv). [M3: A modular world model over streams of tokens](https://arxiv.org/abs/2502.11537).
+**[49] Simulus (formerly M³)** (2026, arXiv). [Simulus: Combining Improvements in Sample-Efficient World Model Agents](https://arxiv.org/abs/2502.11537). Originally released as M³ in 2025; the Simulus title follows the 2026 revision.
 
 <a id="ref-50"></a>
 
@@ -1157,55 +1157,51 @@ The bibliography contains **150 numbered entries**, not necessarily 150 distinct
 
 <a id="ref-138"></a>
 
-**[138] Simulus** (2026, arXiv). [Simulus: combining improvements in sample-efficient world model agents](https://arxiv.org/abs/2502.11537).
+**[138] Genie 3** (2025, Report / preprint). [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/).
 
 <a id="ref-139"></a>
 
-**[139] Genie 3** (2025, Report / preprint). [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/).
+**[139] HY-World 2.0** (2026, arXiv). [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268).
 
 <a id="ref-140"></a>
 
-**[140] HY-World 2.0** (2026, arXiv). [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268).
+**[140] SimPLe** (2020, ICLR). [Model-based reinforcement learning for Atari](https://arxiv.org/abs/1903.00374).
 
 <a id="ref-141"></a>
 
-**[141] SimPLe** (2020, ICLR). [Model-based reinforcement learning for Atari](https://arxiv.org/abs/1903.00374).
+**[141] iWorld-Bench** (2026, ICML). [iWorld-Bench: A benchmark for interactive world models with a unified action generation framework](https://proceedings.mlr.press/v306/fang26l.html).
 
 <a id="ref-142"></a>
 
-**[142] iWorld-Bench** (2026, ICML). [iWorld-Bench: A benchmark for interactive world models with a unified action generation framework](https://proceedings.mlr.press/v306/fang26l.html).
+**[142] WorldRoamBench** (2026, arXiv). [WorldRoamBench: an open-world benchmark for long-horizon stability of interactive world models](https://arxiv.org/abs/2606.31672).
 
 <a id="ref-143"></a>
 
-**[143] WorldRoamBench** (2026, arXiv). [WorldRoamBench: an open-world benchmark for long-horizon stability of interactive world models](https://arxiv.org/abs/2606.31672).
+**[143] PlayWorld** (2026, arXiv). [PlayWorld: benchmarking world models with agent players over long-horizon objectives](https://arxiv.org/abs/2608.13552).
 
 <a id="ref-144"></a>
 
-**[144] PlayWorld** (2026, arXiv). [PlayWorld: benchmarking world models with agent players over long-horizon objectives](https://arxiv.org/abs/2608.13552).
+**[144] Craftax** (2024, ICML). [Craftax: a lightning-fast benchmark for open-ended reinforcement learning](https://proceedings.mlr.press/v235/matthews24a.html).
 
 <a id="ref-145"></a>
 
-**[145] Craftax** (2024, ICML). [Craftax: a lightning-fast benchmark for open-ended reinforcement learning](https://proceedings.mlr.press/v235/matthews24a.html).
+**[145] NeRF2Physics** (2024, CVPR). [Physical Property Understanding from Language-Embedded Feature Fields](https://openaccess.thecvf.com/content/CVPR2024/html/Zhai_Physical_Property_Understanding_from_Language-Embedded_Feature_Fields_CVPR_2024_paper.html).
 
 <a id="ref-146"></a>
 
-**[146] NeRF2Physics** (2024, CVPR). [Physical Property Understanding from Language-Embedded Feature Fields](https://openaccess.thecvf.com/content/CVPR2024/html/Zhai_Physical_Property_Understanding_from_Language-Embedded_Feature_Fields_CVPR_2024_paper.html).
+**[146] RehearseVLA** (2026, CVPR). [RehearseVLA: simulated post-training for VLAs with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html).
 
 <a id="ref-147"></a>
 
-**[147] RehearseVLA** (2026, CVPR). [RehearseVLA: simulated post-training for VLAs with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html).
+**[147] WorldSample** (2026, arXiv). [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1).
 
 <a id="ref-148"></a>
 
-**[148] WorldSample** (2026, arXiv). [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1).
+**[148] XeWorld** (2026, arXiv). [Xeworld: can action-conditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799).
 
 <a id="ref-149"></a>
 
-**[149] XeWorld** (2026, arXiv). [Xeworld: can action-conditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799).
-
-<a id="ref-150"></a>
-
-**[150] Embodied AI Safety Survey** (2026, arXiv). [Safety in embodied AI: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900).
+**[149] Embodied AI Safety Survey** (2026, arXiv). [Safety in embodied AI: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900).
 
 <a id="contributing"></a>
 
