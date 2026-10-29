@@ -1,7 +1,7 @@
 <div align="center">
 
 # Toward an Action-Centered Understanding of World Models: A Survey
-Zhiqi Zhang, Tianyi Liu, Junjie Gao, Zhiwei Li, Tianyu Shen*, Wenguan Wang and Huaping Liu
+Zhiqi Zhang, Tianyi Liu, Junjie Gao, Zhiwei Li, Tianyu Shen*, Kunfeng Wang, Wenguan Wang and Huaping Liu
 
 **Papers · Models · Datasets · Benchmarks · Open-Source Resources**
 
@@ -11,9 +11,9 @@ Zhiqi Zhang, Tianyi Liu, Junjie Gao, Zhiwei Li, Tianyu Shen*, Wenguan Wang and H
 
 World models connect future prediction with executable behavior. This collection follows three complementary roles of action: **action-conditioned dynamics modeling**, **action-oriented decision making**, and **action-mediated agent coordination**. It also connects these roles to foundation models, robotic manipulation, autonomous driving, and virtual interaction.
 
-**Version:** aligned with the survey manuscript `verse2.5`. **Resource update date:** October 26, 2026. Selected links were independently checked; other additions follow the supplied correction list.
+**Version:** aligned with the survey manuscript `verse3.5`. **Resource update date:** October 29, 2026. Selected links were independently checked; other additions follow the supplied correction list.
 
-The collection contains all **132 numbered references** in the manuscript, including contextual surveys, technical reports, datasets, and benchmarks. Categories are non-exclusive: a method may appear in several sections when it performs several action roles.
+The collection contains all **150 numbered references** in the manuscript, including contextual surveys, technical reports, datasets, and benchmarks. Categories are non-exclusive: a method may appear in several sections when it performs several action roles.
 
 ## Table of Contents
 
@@ -50,6 +50,8 @@ The collection contains all **132 numbered references** in the manuscript, inclu
 - [Contributing](#contributing)
 - [Citation](#citation)
 
+<a id="overview"></a>
+
 ## Framework Overview
 <a id="fig-1"></a>
 
@@ -80,7 +82,7 @@ Action representation is a complementary axis rather than a fourth role. Discret
 
 ## Reading the Tables
 
-- **Ref.** preserves the numbered reference in `verse2.5`; click it to see the reference index.
+- **Ref.** preserves the numbered reference in `verse3.5`; click it to see the reference index.
 - **Paper / Report** metadata primarily follows the manuscript. Selected publication-year corrections and updated release notes are recorded in [LINK_AUDIT.md](LINK_AUDIT.md).
 - **Project**, **Code**, **Data / Toolkit**, and **Weights** identify different resource types. A project page or paper does not imply released code or weights.
 - **-** means that a corresponding public resource link has not been confirmed for this collection. It does not mean that no resource exists.
@@ -103,6 +105,8 @@ Background and context from Sections I-II. VLA-only papers are included as conte
 | [7](#ref-7) | 2026 | arXiv | **World Action Models Survey** | [World action models: A survey](https://arxiv.org/abs/2606.20781) | - | - |
 | [17](#ref-17) | 2026 | TechRxiv | **Learning to Model the World** | [Learning to model the world: A survey of world models in artificial intelligence](https://www.techrxiv.org/doi/abs/10.36227/techrxiv.177274570.09578608/v1) | - | - |
 | [18](#ref-18) | 2026 | TechRxiv | **World Models for VLA Agents** | [Towards generalist embodied ai: a survey on world models for vla agents](https://www.techrxiv.org/doi/abs/10.36227/techrxiv.176948355.54623875/v1) | - | - |
+| [19](#ref-19) | 2024 | Technical report | **Sora Technical Report** | [Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/) | - | - |
+
 
 <a id="dynamics"></a>
 
@@ -125,23 +129,25 @@ Section III-A.1: image, video, and structured geometric predictions, including m
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [23](#ref-23) | 2024 | ICLR | **UniSim** | [Learning interactive real-world simulators](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c4d66eae503694424123b93ac0fbaf17-Abstract-Conference.html) | [Project](https://universal-simulator.github.io/unisim/) | Not confirmed |
-| [26](#ref-26) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
+| [24](#ref-24) | 2024 | ICLR | **UniSim** | [Learning interactive real-world simulators](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c4d66eae503694424123b93ac0fbaf17-Abstract-Conference.html) | [Project](https://universal-simulator.github.io/unisim/) | Not confirmed |
+| [27](#ref-27) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
 | [10](#ref-10) | 2024 | NeurIPS | **Vista** | [Vista: a generalizable driving world model with high fidelity and versatile controllability](https://arxiv.org/abs/2405.17398) | [Project](https://opendrivelab.com/Vista/) | [Code](https://github.com/OpenDriveLab/Vista) |
 | [9](#ref-9) | 2024 | CVPR | **Drive-WM** | [Driving into the future: multiview visual forecasting and planning with world model for autonomous driving](https://arxiv.org/abs/2311.17918) | [Project](https://drive-wm.github.io/) | [Code](https://github.com/BraveGroup/Drive-WM) |
-| [31](#ref-31) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
-| [32](#ref-32) | 2024 | NeurIPS | **iVideoGPT** | [iVideoGPT: interactive VideoGPTs are scalable world models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | - | [Code](https://github.com/thuml/iVideoGPT) |
-| [25](#ref-25) | 2025 | NeurIPS | **Interactive Video World Models** | [Learning world models for interactive video generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html) | - | [Code](https://github.com/yeyutaihan/vrag) |
-| [34](#ref-34) | 2025 | arXiv | **DeepVerse** | [DeepVerse: 4D autoregressive video generation as a world model](https://arxiv.org/abs/2506.01103v1) | - | [Code](https://github.com/SOTAMak1r/DeepVerse) |
-| [30](#ref-30) | 2025 | arXiv | **Cosmos** | [Cosmos world foundation model platform for physical AI](https://arxiv.org/abs/2501.03575v1) | - | [Code](https://github.com/NVIDIA/cosmos) / [Predict1](https://github.com/nvidia-cosmos/cosmos-predict1) |
-| [24](#ref-24) | 2025 | ICCV | **GWM** | [GWM: towards scalable Gaussian world models for robotic manipulation](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_GWM_Towards_Scalable_Gaussian_World_Models_for_Robotic_Manipulation_ICCV_2025_paper.html) | [Project](https://gaussian-world-model.github.io/) | [Code](https://github.com/Gaussian-World-Model/gaussianwm) |
-| [33](#ref-33) | 2025 | NeurIPS | **SAMPO** | [SAMPO: scale-wise autoregression with motion prompt for generative world models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/829609778426c334d005d5ab235c2301-Abstract-Conference.html) | [Project](https://sanmumumu.github.io/SAMPO/) | [Code](https://github.com/SanMumumu/SAMPO) |
-| [28](#ref-28) | 2026 | arXiv | **CausalWM** | [CausalWM: causal chain-of-thought reasoning for embodied world model](https://arxiv.org/abs/2609.23184) | [Project](https://aetherlabsai.github.io/CausalWM/) | [Code](https://github.com/AetherLabsAI/CausalWM) |
-| [29](#ref-29) | 2026 | arXiv | **Infinite Worlds** | [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534) | [Project](https://technology.robbyant.com/lingbot-world-v2) | [Code](https://github.com/Robbyant/lingbot-world-v2) |
-| [35](#ref-35) | 2026 | arXiv | **RynnWorld-Teleop** | [RynnWorld-Teleop: an action-conditioned world model for digital teleoperation](https://arxiv.org/abs/2607.06558) | [Project](https://alibaba-damo-academy.github.io/RynnWorld-Teleop.github.io/) | [Code](https://github.com/alibaba-damo-academy/RynnWorld-Teleop) |
-| [36](#ref-36) | 2026 | ECCV | **Transferable Dynamics Priors** | [Learning transferable dynamics priors from action to world modeling](https://arxiv.org/abs/2606.29501) | [Project](https://logosintelligencelab.github.io/A2World/) | [Code](https://github.com/LogosIntelligenceLab/A2World) |
-| [21](#ref-21) | 2026 | arXiv | **DreamX-Phi 1.0** | [DreamX-Phi 1.0: action-conditioned video world model for robotic manipulation](https://arxiv.org/abs/2608.13489) | [Release status](https://github.com/AMAP-ML/DreamX-Phi) | Pending release |
-| [27](#ref-27) | - | Unresolved | **UniSim (Sensor Simulation)** | - | - | - |
+| [32](#ref-32) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
+| [33](#ref-33) | 2024 | NeurIPS | **iVideoGPT** | [iVideoGPT: interactive VideoGPTs are scalable world models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | - | [Code](https://github.com/thuml/iVideoGPT) |
+| [26](#ref-26) | 2025 | NeurIPS | **Interactive Video World Models** | [Learning world models for interactive video generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html) | - | [Code](https://github.com/yeyutaihan/vrag) |
+| [35](#ref-35) | 2025 | arXiv | **DeepVerse** | [DeepVerse: 4D autoregressive video generation as a world model](https://arxiv.org/abs/2506.01103v1) | - | [Code](https://github.com/SOTAMak1r/DeepVerse) |
+| [31](#ref-31) | 2025 | arXiv | **Cosmos** | [Cosmos world foundation model platform for physical AI](https://arxiv.org/abs/2501.03575v1) | - | [Code](https://github.com/NVIDIA/cosmos) / [Predict1](https://github.com/nvidia-cosmos/cosmos-predict1) |
+| [25](#ref-25) | 2025 | ICCV | **GWM** | [GWM: towards scalable Gaussian world models for robotic manipulation](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_GWM_Towards_Scalable_Gaussian_World_Models_for_Robotic_Manipulation_ICCV_2025_paper.html) | [Project](https://gaussian-world-model.github.io/) | [Code](https://github.com/Gaussian-World-Model/gaussianwm) |
+| [34](#ref-34) | 2025 | NeurIPS | **SAMPO** | [SAMPO: scale-wise autoregression with motion prompt for generative world models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/829609778426c334d005d5ab235c2301-Abstract-Conference.html) | [Project](https://sanmumumu.github.io/SAMPO/) | [Code](https://github.com/SanMumumu/SAMPO) |
+| [29](#ref-29) | 2026 | arXiv | **CausalWM** | [CausalWM: causal chain-of-thought reasoning for embodied world model](https://arxiv.org/abs/2609.23184) | [Project](https://aetherlabsai.github.io/CausalWM/) | [Code](https://github.com/AetherLabsAI/CausalWM) |
+| [30](#ref-30) | 2026 | arXiv | **Infinite Worlds** | [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534) | [Project](https://technology.robbyant.com/lingbot-world-v2) | [Code](https://github.com/Robbyant/lingbot-world-v2) |
+| [37](#ref-37) | 2026 | arXiv | **RynnWorld-Teleop** | [RynnWorld-Teleop: an action-conditioned world model for digital teleoperation](https://arxiv.org/abs/2607.06558) | [Project](https://alibaba-damo-academy.github.io/RynnWorld-Teleop.github.io/) | [Code](https://github.com/alibaba-damo-academy/RynnWorld-Teleop) |
+| [38](#ref-38) | 2026 | ECCV | **Transferable Dynamics Priors** | [Learning transferable dynamics priors from action to world modeling](https://arxiv.org/abs/2606.29501) | [Project](https://logosintelligencelab.github.io/A2World/) | [Code](https://github.com/LogosIntelligenceLab/A2World) |
+| [22](#ref-22) | 2026 | arXiv | **DreamX-Phi 1.0** | [DreamX-Phi 1.0: action-conditioned video world model for robotic manipulation](https://arxiv.org/abs/2608.13489) | [Release status](https://github.com/AMAP-ML/DreamX-Phi) | Pending release |
+| [28](#ref-28) | - | Unresolved | **UniSim (Sensor Simulation)** | - | - | - |
+| [36](#ref-36) | 2026 | CVPR | **VerseCrafter** | [VerseCrafter: Dynamic realistic video world model with 4D geometric control](https://arxiv.org/abs/2601.05138) | - | [Code](https://github.com/TencentARC/VerseCrafter) |
+
 
 
 <a id="latent"></a>
@@ -153,23 +159,26 @@ Section III-A.2: predictive dynamics in compact, task-relevant, or object-centri
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | [2](#ref-2) | 2019 | ICML | **PlaNet** | [Learning latent dynamics for planning from pixels](https://proceedings.mlr.press/v97/hafner19a.html) | - | [Code](https://github.com/google-research/planet) |
-| [19](#ref-19) | 2020 | ICLR | **Dreamer** | [Dream to control: Learning behaviors by latent imagination](https://openreview.net/forum?id=S1lOTC4tDS) | - | [Code](https://github.com/danijar/dreamer) |
-| [38](#ref-38) | 2021 | ICLR | **DreamerV2** | [Mastering atari with discrete world models](https://openreview.net/forum?id=0oabwyZbOu) | - | [Code](https://github.com/danijar/dreamerv2) |
-| [37](#ref-37) | 2023 | CoRL | **DayDreamer** | [DayDreamer: world models for physical robot learning](https://proceedings.mlr.press/v205/wu23c.html) | - | [Code](https://github.com/danijar/daydreamer) |
-| [42](#ref-42) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
-| [43](#ref-43) | 2023 | NeurIPS | **STORM** | [STORM: efficient stochastic transformer based world models for reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract.html) | - | [Code](https://github.com/weipu-zhang/STORM) |
+| [20](#ref-20) | 2020 | ICLR | **Dreamer** | [Dream to control: Learning behaviors by latent imagination](https://openreview.net/forum?id=S1lOTC4tDS) | - | [Code](https://github.com/danijar/dreamer) |
+| [40](#ref-40) | 2021 | ICLR | **DreamerV2** | [Mastering atari with discrete world models](https://openreview.net/forum?id=0oabwyZbOu) | - | [Code](https://github.com/danijar/dreamerv2) |
+| [39](#ref-39) | 2023 | CoRL | **DayDreamer** | [DayDreamer: world models for physical robot learning](https://proceedings.mlr.press/v205/wu23c.html) | - | [Code](https://github.com/danijar/daydreamer) |
+| [45](#ref-45) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
+| [46](#ref-46) | 2023 | NeurIPS | **STORM** | [STORM: efficient stochastic transformer based world models for reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract.html) | - | [Code](https://github.com/weipu-zhang/STORM) |
 | [11](#ref-11) | 2024 | ICML | **Genie** | [Genie: generative interactive environments](https://proceedings.mlr.press/v235/bruce24a.html) | - | Not confirmed |
-| [20](#ref-20) | 2024 | ICLR | **TD-MPC2** | [TD-MPC2: scalable, robust world models for continuous control](https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html) | [Project](https://www.tdmpc2.com/) | [Code](https://github.com/nicklashansen/tdmpc2) |
-| [39](#ref-39) | 2025 | Nature | **DreamerV3** | [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2) | - | [Code](https://github.com/danijar/dreamerv3) |
-| [46](#ref-46) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
+| [21](#ref-21) | 2024 | ICLR | **TD-MPC2** | [TD-MPC2: scalable, robust world models for continuous control](https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html) | [Project](https://www.tdmpc2.com/) | [Code](https://github.com/nicklashansen/tdmpc2) |
+| [41](#ref-41) | 2025 | Nature | **DreamerV3** | [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2) | - | [Code](https://github.com/danijar/dreamerv3) |
+| [50](#ref-50) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
 | [12](#ref-12) | 2025 | ICML | **AdaWorld** | [AdaWorld: learning adaptable world models with latent actions](https://proceedings.mlr.press/v267/gao25u.html) | [Project](https://adaptable-world-model.github.io/) | [Code](https://github.com/Little-Podi/AdaWorld) |
-| [40](#ref-40) | 2025 | ICML | **DINO-WM** | [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html) | [Project](https://dino-wm.github.io/) | [Code](https://github.com/gaoyuezhou/dino_wm) |
-| [41](#ref-41) | 2025 | ICML | **SOLD** | [SOLD: slot object-centric latent dynamics models for relational manipulation learning from pixels](https://proceedings.mlr.press/v267/mosbach25a.html) | - | [Code](https://github.com/maltemosbach/sold) |
-| [44](#ref-44) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
-| [45](#ref-45) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
-| [49](#ref-49) | 2026 | TMLR | **JEPA-WMs** | [What drives success in physical planning with joint-embedding predictive world models?](https://arxiv.org/abs/2512.24497) | - | [Code](https://github.com/facebookresearch/jepa-wms) |
-| [50](#ref-50) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
-| [51](#ref-51) | 2026 | arXiv | **LeWorldModel** | [Leworldmodel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312) | [Project](https://le-wm.github.io/) | [Code](https://github.com/lucas-maes/le-wm) |
+| [42](#ref-42) | 2025 | ICML | **DINO-WM** | [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html) | [Project](https://dino-wm.github.io/) | [Code](https://github.com/gaoyuezhou/dino_wm) |
+| [43](#ref-43) | 2025 | ICML | **SOLD** | [SOLD: slot object-centric latent dynamics models for relational manipulation learning from pixels](https://proceedings.mlr.press/v267/mosbach25a.html) | - | [Code](https://github.com/maltemosbach/sold) |
+| [47](#ref-47) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
+| [48](#ref-48) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
+| [53](#ref-53) | 2026 | TMLR | **JEPA-WMs** | [What drives success in physical planning with joint-embedding predictive world models?](https://arxiv.org/abs/2512.24497) | - | [Code](https://github.com/facebookresearch/jepa-wms) |
+| [54](#ref-54) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
+| [55](#ref-55) | 2026 | arXiv | **LeWorldModel** | [Leworldmodel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312) | [Project](https://le-wm.github.io/) | [Code](https://github.com/lucas-maes/le-wm) |
+| [44](#ref-44) | 2025 | Frontiers in Neurorobotics | **FOCUS** | [Focus: object-centric world models for robotic manipulation](https://doi.org/10.3389/fnbot.2025.1585386) | [Project](https://focus-manipulation.github.io/) | [Code](https://github.com/StefanoFerraro/FOCUS) |
+| [49](#ref-49) | 2025 | arXiv | **M3** | [M3: A modular world model over streams of tokens](https://arxiv.org/abs/2502.11537) | - | [Code](https://github.com/leor-c/M3) |
+
 
 
 <a id="decisions"></a>
@@ -195,15 +204,17 @@ Section III-B.1(a): candidate actions are evaluated and optimized at decision ti
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | [4](#ref-4) | 2020 | Nature | **MuZero** | [Mastering atari, go, chess and shogi by planning with a learned model](https://www.nature.com/articles/s41586-020-03051-4) | - | - |
-| [48](#ref-48) | 2022 | ICML | **TD-MPC** | [Temporal difference learning for model predictive control](https://proceedings.mlr.press/v162/hansen22a.html) | - | [Code](https://github.com/nicklashansen/tdmpc) |
-| [20](#ref-20) | 2024 | ICLR | **TD-MPC2** | [TD-MPC2: scalable, robust world models for continuous control](https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html) | [Project](https://www.tdmpc2.com/) | [Code](https://github.com/nicklashansen/tdmpc2) |
-| [22](#ref-22) | 2024 | NeurIPS | **PIVOT-R** | [Pivot-r: primitive-driven waypoint-aware world model for robotic manipulation](https://proceedings.neurips.cc/paper_files/paper/2024/file/6164b6e5352c139e9ddc1a98c09e4e4a-Paper-Conference.pdf) | - | [Code](https://github.com/abliao/PIVOT-R) |
-| [46](#ref-46) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
-| [40](#ref-40) | 2025 | ICML | **DINO-WM** | [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html) | [Project](https://dino-wm.github.io/) | [Code](https://github.com/gaoyuezhou/dino_wm) |
-| [51](#ref-51) | 2026 | arXiv | **LeWorldModel** | [Leworldmodel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312) | [Project](https://le-wm.github.io/) | [Code](https://github.com/lucas-maes/le-wm) |
-| [49](#ref-49) | 2026 | TMLR | **JEPA-WMs** | [What drives success in physical planning with joint-embedding predictive world models?](https://arxiv.org/abs/2512.24497) | - | [Code](https://github.com/facebookresearch/jepa-wms) |
-| [50](#ref-50) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
-| [52](#ref-52) | 2026 | arXiv | **Planning Limits of Latent World Models** | [The planning limits of latent world models](https://arxiv.org/abs/2609.39235) | - | - |
+| [52](#ref-52) | 2022 | ICML | **TD-MPC** | [Temporal difference learning for model predictive control](https://proceedings.mlr.press/v162/hansen22a.html) | - | [Code](https://github.com/nicklashansen/tdmpc) |
+| [21](#ref-21) | 2024 | ICLR | **TD-MPC2** | [TD-MPC2: scalable, robust world models for continuous control](https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html) | [Project](https://www.tdmpc2.com/) | [Code](https://github.com/nicklashansen/tdmpc2) |
+| [23](#ref-23) | 2024 | NeurIPS | **PIVOT-R** | [Pivot-r: primitive-driven waypoint-aware world model for robotic manipulation](https://proceedings.neurips.cc/paper_files/paper/2024/file/6164b6e5352c139e9ddc1a98c09e4e4a-Paper-Conference.pdf) | - | [Code](https://github.com/abliao/PIVOT-R) |
+| [50](#ref-50) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
+| [42](#ref-42) | 2025 | ICML | **DINO-WM** | [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html) | [Project](https://dino-wm.github.io/) | [Code](https://github.com/gaoyuezhou/dino_wm) |
+| [55](#ref-55) | 2026 | arXiv | **LeWorldModel** | [Leworldmodel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312) | [Project](https://le-wm.github.io/) | [Code](https://github.com/lucas-maes/le-wm) |
+| [53](#ref-53) | 2026 | TMLR | **JEPA-WMs** | [What drives success in physical planning with joint-embedding predictive world models?](https://arxiv.org/abs/2512.24497) | - | [Code](https://github.com/facebookresearch/jepa-wms) |
+| [54](#ref-54) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
+| [57](#ref-57) | 2026 | arXiv | **Planning Limits of Latent World Models** | [The planning limits of latent world models](https://arxiv.org/abs/2609.39235) | - | - |
+| [56](#ref-56) | 2026 | arXiv | **MoWM** | [MoWM: mixture-of-world-models for embodied planning via latent-to-pixel feature modulation](https://arxiv.org/abs/2509.21797) | - | [Code](https://github.com/tsinghua-fib-lab/MoWM) |
+
 
 
 <a id="imagination"></a>
@@ -215,18 +226,20 @@ Section III-B.1(b): imagined experience is used to train a policy.
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
 | [5](#ref-5) | 2018 | NeurIPS | **World Models** | [Recurrent World Models Facilitate Policy Evolution](https://arxiv.org/abs/1803.10122) | [Project](https://worldmodels.github.io/) | - |
-| [19](#ref-19) | 2020 | ICLR | **Dreamer** | [Dream to control: Learning behaviors by latent imagination](https://openreview.net/forum?id=S1lOTC4tDS) | - | [Code](https://github.com/danijar/dreamer) |
-| [38](#ref-38) | 2021 | ICLR | **DreamerV2** | [Mastering atari with discrete world models](https://openreview.net/forum?id=0oabwyZbOu) | - | [Code](https://github.com/danijar/dreamerv2) |
-| [42](#ref-42) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
-| [43](#ref-43) | 2023 | NeurIPS | **STORM** | [STORM: efficient stochastic transformer based world models for reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract.html) | - | [Code](https://github.com/weipu-zhang/STORM) |
-| [31](#ref-31) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
-| [39](#ref-39) | 2025 | Nature | **DreamerV3** | [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2) | - | [Code](https://github.com/danijar/dreamerv3) |
-| [44](#ref-44) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
-| [45](#ref-45) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
-| [55](#ref-55) | 2025 | arXiv | **WMPO** | [Wmpo: world model-based policy optimization for vision-language-action models](https://arxiv.org/abs/2511.09515) | - | [Code](https://github.com/WM-PO/WMPO) |
-| [56](#ref-56) | 2025 | CVPR | **MoSim** | [Neural motion simulator pushing the limit of world models in reinforcement learning](https://arxiv.org/abs/2504.07095) | [Project](https://oamics.github.io/mosim_page/) | [Code](https://github.com/OamIcs/MoSim) |
-| [53](#ref-53) | 2025 | arXiv | **DreamGen** | [Dreamgen: Unlocking generalization in robot learning through video world models](https://arxiv.org/abs/2505.12705) | [Project](https://research.nvidia.com/labs/gear/dreamgen/) | [Code](https://github.com/NVIDIA/GR00T-Dreams) |
-| [54](#ref-54) | 2026 | ICRA | **Dream2Flow** | [Dream2flow: Bridging video generation and open-world manipulation with 3d object flow](https://doi.org/10.1109/ICRA57385.2026.11697043) | [Project](https://dream2flow.github.io/) | [Code](https://github.com/KDharmarajanDev/Dream2Flow) |
+| [20](#ref-20) | 2020 | ICLR | **Dreamer** | [Dream to control: Learning behaviors by latent imagination](https://openreview.net/forum?id=S1lOTC4tDS) | - | [Code](https://github.com/danijar/dreamer) |
+| [40](#ref-40) | 2021 | ICLR | **DreamerV2** | [Mastering atari with discrete world models](https://openreview.net/forum?id=0oabwyZbOu) | - | [Code](https://github.com/danijar/dreamerv2) |
+| [45](#ref-45) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
+| [46](#ref-46) | 2023 | NeurIPS | **STORM** | [STORM: efficient stochastic transformer based world models for reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract.html) | - | [Code](https://github.com/weipu-zhang/STORM) |
+| [32](#ref-32) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
+| [41](#ref-41) | 2025 | Nature | **DreamerV3** | [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2) | - | [Code](https://github.com/danijar/dreamerv3) |
+| [47](#ref-47) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
+| [48](#ref-48) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
+| [60](#ref-60) | 2025 | arXiv | **WMPO** | [Wmpo: world model-based policy optimization for vision-language-action models](https://arxiv.org/abs/2511.09515) | - | [Code](https://github.com/WM-PO/WMPO) |
+| [61](#ref-61) | 2025 | CVPR | **MoSim** | [Neural motion simulator pushing the limit of world models in reinforcement learning](https://arxiv.org/abs/2504.07095) | [Project](https://oamics.github.io/mosim_page/) | [Code](https://github.com/OamIcs/MoSim) |
+| [58](#ref-58) | 2025 | arXiv | **DreamGen** | [Dreamgen: Unlocking generalization in robot learning through video world models](https://arxiv.org/abs/2505.12705) | [Project](https://research.nvidia.com/labs/gear/dreamgen/) | [Code](https://github.com/NVIDIA/GR00T-Dreams) |
+| [59](#ref-59) | 2026 | ICRA | **Dream2Flow** | [Dream2flow: Bridging video generation and open-world manipulation with 3d object flow](https://doi.org/10.1109/ICRA57385.2026.11697043) | [Project](https://dream2flow.github.io/) | [Code](https://github.com/KDharmarajanDev/Dream2Flow) |
+| [62](#ref-62) | 2025 | arXiv | **NORA-1.5** | [NORA-1.5: a vision-language-action model trained using world model- and action-based preference rewards](https://arxiv.org/abs/2511.14659v1) | [Project](https://declare-lab.github.io/nora-1.5) | [Code](https://github.com/declare-lab/nora-1.5) |
+
 
 
 <a id="integrated"></a>
@@ -237,15 +250,19 @@ Section III-B.2: world prediction and action generation share an architecture, r
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project                               | Code |
 | --- | --- | --- | --- | --- |---------------------------------------| --- |
-| [57](#ref-57) | 2025 | arXiv | **RynnVLA-002** | [Rynnvla-002: a unified vision-language-action and world model](https://arxiv.org/abs/2511.17502) | -                                     | [Code](https://github.com/alibaba-damo-academy/RynnVLA-002) |
-| [58](#ref-58) | 2026 | arXiv | **τ0-WM** | [τ0-WM: A Unified Video-Action World Model for Robotic Manipulation](https://arxiv.org/abs/2606.01027) | [Project](https://tau0-wm.github.io/) | [Code](https://github.com/sii-research/tau-0-wm) |
-| [60](#ref-60) | 2026 | arXiv | **LingBot-VA** | [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998) | [Project](https://technology.robbyant.com/lingbot-va) | [Code](https://github.com/Robbyant/lingbot-va) |
-| [61](#ref-61) | 2026 | arXiv | **OpenWAM** | [Openwam: an open, modular exploration towards systematic world-action model pretraining](https://arxiv.org/abs/2609.07398) | [Project](https://openwam-official.github.io/) | [Code](https://github.com/OpenWAM-Official/OpenWAM) |
-| [62](#ref-62) | 2026 | arXiv | **ABot-M0.5** | [Abot-m0.5: unified mobility-and-manipulation world action model](https://arxiv.org/abs/2607.00678) | -                                     | [Code](https://github.com/amap-cvlab/ABot-Manipulation) |
-| [63](#ref-63) | 2026 | arXiv | **LiLa-WAM** | [LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation](https://arxiv.org/abs/2608.03701) | [Project](https://teee000.github.io/LiLa-WAM-page) | [Code](https://github.com/teee000/LiLa-WAM) |
-| [64](#ref-64) | 2026 | arXiv | **InternW0-Δ** | [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394) | [Project](https://internrobotics.github.io/InternW0-Delta/) | [Code](https://github.com/InternRobotics/InternW0-Delta) |
-| [65](#ref-65) | 2026 | arXiv | **Fast-WAM** | [Fast-wam: do world action models need test-time future imagination?](https://arxiv.org/abs/2603.16666) | [Project](https://yuantianyuan01.github.io/FastWAM/) | [Code](https://github.com/yuantianyuan01/FastWAM) |
-| [59](#ref-59) | 2026 | CVPR | **Motus** | [Motus: A unified latent action world model](https://arxiv.org/abs/2512.13030) | [Project](https://motus-robotics.github.io/motus) | [Code](https://github.com/thu-ml/Motus) |
+| [64](#ref-64) | 2025 | arXiv | **RynnVLA-002** | [Rynnvla-002: a unified vision-language-action and world model](https://arxiv.org/abs/2511.17502) | -                                     | [Code](https://github.com/alibaba-damo-academy/RynnVLA-002) |
+| [65](#ref-65) | 2026 | arXiv | **τ0-WM** | [τ0-WM: A Unified Video-Action World Model for Robotic Manipulation](https://arxiv.org/abs/2606.01027) | [Project](https://tau0-wm.github.io/) | [Code](https://github.com/sii-research/tau-0-wm) |
+| [67](#ref-67) | 2026 | arXiv | **LingBot-VA** | [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998) | [Project](https://technology.robbyant.com/lingbot-va) | [Code](https://github.com/Robbyant/lingbot-va) |
+| [69](#ref-69) | 2026 | arXiv | **OpenWAM** | [Openwam: an open, modular exploration towards systematic world-action model pretraining](https://arxiv.org/abs/2609.07398) | [Project](https://openwam-official.github.io/) | [Code](https://github.com/OpenWAM-Official/OpenWAM) |
+| [70](#ref-70) | 2026 | arXiv | **ABot-M0.5** | [Abot-m0.5: unified mobility-and-manipulation world action model](https://arxiv.org/abs/2607.00678) | -                                     | [Code](https://github.com/amap-cvlab/ABot-Manipulation) |
+| [71](#ref-71) | 2026 | arXiv | **LiLa-WAM** | [LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation](https://arxiv.org/abs/2608.03701) | [Project](https://teee000.github.io/LiLa-WAM-page) | [Code](https://github.com/teee000/LiLa-WAM) |
+| [72](#ref-72) | 2026 | arXiv | **InternW0-Δ** | [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394) | [Project](https://internrobotics.github.io/InternW0-Delta/) | [Code](https://github.com/InternRobotics/InternW0-Delta) |
+| [73](#ref-73) | 2026 | arXiv | **Fast-WAM** | [Fast-wam: do world action models need test-time future imagination?](https://arxiv.org/abs/2603.16666) | [Project](https://yuantianyuan01.github.io/FastWAM/) | [Code](https://github.com/yuantianyuan01/FastWAM) |
+| [66](#ref-66) | 2026 | CVPR | **Motus** | [Motus: A unified latent action world model](https://arxiv.org/abs/2512.13030) | [Project](https://motus-robotics.github.io/motus) | [Code](https://github.com/thu-ml/Motus) |
+| [63](#ref-63) | 2025 | arXiv | **WorldVLA** | [Worldvla: towards autoregressive action world model](https://arxiv.org/abs/2506.21539) | - | - |
+| [68](#ref-68) | 2026 | arXiv | **LingBot-VA 2.0** | [Native video-action pretraining for generalizable robot control](https://arxiv.org/abs/2607.08639) | - | - |
+| [121](#ref-121) | 2025 | ICLR | **LAW** | [Enhancing end-to-end autonomous driving with latent world model](https://proceedings.iclr.cc/paper_files/paper/2025/hash/6aa4967920e495e90aeeaa3acf18d019-Abstract-Conference.html) | - | [Code](https://github.com/BraveGroup/LAW) |
+
 
 
 <a id="online-feedback"></a>
@@ -256,10 +273,10 @@ Section III-B.3(a): observed execution outcomes update state, context, or replan
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [46](#ref-46) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
-| [60](#ref-60) | 2026 | arXiv | **LingBot-VA** | [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998) | [Project](https://technology.robbyant.com/lingbot-va) | [Code](https://github.com/Robbyant/lingbot-va) |
-| [66](#ref-66) | 2026 | arXiv | **Feedback World Model** | [Feedback world model enables precise guidance of diffusion policy](https://arxiv.org/abs/2605.15705) | - | - |
-| [50](#ref-50) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
+| [50](#ref-50) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
+| [67](#ref-67) | 2026 | arXiv | **LingBot-VA** | [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998) | [Project](https://technology.robbyant.com/lingbot-va) | [Code](https://github.com/Robbyant/lingbot-va) |
+| [74](#ref-74) | 2026 | arXiv | **Feedback World Model** | [Feedback world model enables precise guidance of diffusion policy](https://arxiv.org/abs/2605.15705) | - | - |
+| [54](#ref-54) | 2026 | arXiv | **AdaJEPA** | [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026) | [Project](https://agenticlearning.ai/adajepa/) | [Code](https://github.com/agentic-learning-ai-lab/adajepa) |
 
 
 <a id="offline-feedback"></a>
@@ -270,10 +287,10 @@ Section III-B.3(b): collected real trajectories support iterative world-model or
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [67](#ref-67) | 2025 | ICLR | **AdaWM** | [Adawm: Adaptive world model based planning for autonomous driving](https://proceedings.iclr.cc/paper_files/paper/2025/file/d4c745dcbaf8ef0d7e145754e31b1516-Paper-Conference.pdf) | - | - |
-| [68](#ref-68) | 2026 | arXiv | **VLAW** | [Vlaw: iterative co-improvement of vision-language-action policy and world model](https://arxiv.org/abs/2602.12063) | [Project](https://sites.google.com/view/vlaw-arxiv) | [Code (WM post-training)](https://github.com/Robert-gyj/Ctrl-World) |
-| [69](#ref-69) | 2026 | arXiv | **World-VLA-Loop** | [World-vla-loop: closed-loop learning of video world model and vla policy](https://arxiv.org/abs/2602.06508) | - | - |
-| [70](#ref-70) | 2026 | arXiv | **WoVR** | [Wovr: world models as reliable simulators for post-training vla policies with rl](https://arxiv.org/abs/2602.13977) | - | - |
+| [75](#ref-75) | 2025 | ICLR | **AdaWM** | [Adawm: Adaptive world model based planning for autonomous driving](https://proceedings.iclr.cc/paper_files/paper/2025/file/d4c745dcbaf8ef0d7e145754e31b1516-Paper-Conference.pdf) | - | - |
+| [76](#ref-76) | 2026 | arXiv | **VLAW** | [Vlaw: iterative co-improvement of vision-language-action policy and world model](https://arxiv.org/abs/2602.12063) | [Project](https://sites.google.com/view/vlaw-arxiv) | [Code (WM post-training)](https://github.com/Robert-gyj/Ctrl-World) |
+| [77](#ref-77) | 2026 | arXiv | **World-VLA-Loop** | [World-vla-loop: closed-loop learning of video world model and vla policy](https://arxiv.org/abs/2602.06508) | - | - |
+| [78](#ref-78) | 2026 | arXiv | **WoVR** | [Wovr: world models as reliable simulators for post-training vla policies with rl](https://arxiv.org/abs/2602.13977) | - | - |
 
 <a id="coordination"></a>
 
@@ -297,9 +314,9 @@ Section III-C.1: independently controlled agents interact with a common predicti
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [71](#ref-71) | 2026 | arXiv | **Khora** | [Population-Scalable Multi-Agent World Modeling](https://arxiv.org/abs/2608.08600) | [Project](https://ophilus.ai/blog/khora) | - |
-| [72](#ref-72) | 2026 | arXiv | **γ-World** | [Gamma-world: generative multi-agent world modeling beyond two players](https://arxiv.org/abs/2605.28816) | - | [Code](https://github.com/nv-tlabs/Gamma-World) |
-| [73](#ref-73) | 2026 | arXiv | **ME-World** | [Multi-agent egocentric world model with fine-grained embodied interaction](https://arxiv.org/abs/2610.12299) | [Project](https://cvlab-kaist.github.io/ME-World/) | [Code](https://github.com/cvlab-kaist/ME-World) |
+| [79](#ref-79) | 2026 | arXiv | **Khora** | [Population-Scalable Multi-Agent World Modeling](https://arxiv.org/abs/2608.08600) | [Project](https://ophilus.ai/blog/khora) | - |
+| [80](#ref-80) | 2026 | arXiv | **γ-World** | [Gamma-world: generative multi-agent world modeling beyond two players](https://arxiv.org/abs/2605.28816) | - | [Code](https://github.com/nv-tlabs/Gamma-World) |
+| [81](#ref-81) | 2026 | arXiv | **ME-World** | [Multi-agent egocentric world model with fine-grained embodied interaction](https://arxiv.org/abs/2610.12299) | [Project](https://cvlab-kaist.github.io/ME-World/) | [Code](https://github.com/cvlab-kaist/ME-World) |
 
 
 <a id="distributed"></a>
@@ -311,7 +328,7 @@ Section III-C.2: local predictors or representations coordinate through plans, i
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project                                                   | Code                                           |
 | --- | --- | --- | --- | --- |-----------------------------------------------------------|------------------------------------------------|
 | [15](#ref-15) | 2025 | Report / preprint | **Communicating Plans, Not Percepts** | [Communicating plans, not percepts: Scalable multi-agent coordination with embodied world models](https://openreview.net/forum?id=yKmzcP83II) | -                                                         | -                                              |
-| [74](#ref-74) | 2025 | Report / preprint | **IWoL** | [Learning to interact in world latent for team coordination](https://arxiv.org/abs/2509.25550) | [Project](https://dongsuleetech.github.io/projects/IWoL/) | [Code](https://github.com/DongsuLeeTech/IWoL)  |
+| [82](#ref-82) | 2025 | Report / preprint | **IWoL** | [Learning to interact in world latent for team coordination](https://arxiv.org/abs/2509.25550) | [Project](https://dongsuleetech.github.io/projects/IWoL/) | [Code](https://github.com/DongsuLeeTech/IWoL)  |
 | [13](#ref-13) | 2026 | ICLR | **SeqWM** | [Empowering multi-robot cooperation via sequential world models](https://proceedings.iclr.cc/paper_files/paper/2026/file/16415eed5a0a121bfce79924db05d3fe-Paper-Conference.pdf) | [Project](https://zhaozijie2022.github.io/seqwm/)         | [Code](https://github.com/zhaozijie2022/seqwm) |
 | [14](#ref-14) | 2026 | ICML | **DMAWM** | [Learning disentangled multi-agent world model for decentralized control](https://proceedings.mlr.press/v306/xue26e.html) | -                                                         | [Code](https://github.com/DiXue98/DMAWM)       |
 
@@ -323,7 +340,7 @@ CoVLA is discussed as an environment-mediated coordination example, not as a dis
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [75](#ref-75) | 2026 | arXiv | **MARS / CoVLA** | [Advances and innovations in the multi-agent robotic system (mars) challenge](https://arxiv.org/abs/2601.18733) | - | - |
+| [83](#ref-83) | 2026 | arXiv | **MARS / CoVLA** | [Advances and innovations in the multi-agent robotic system (mars) challenge](https://arxiv.org/abs/2601.18733) | - | - |
 
 <a id="foundation-models"></a>
 
@@ -341,18 +358,21 @@ Section IV-B: scalable predictive models and world-action foundations. Some entr
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [26](#ref-26) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
+| [27](#ref-27) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
 | [11](#ref-11) | 2024 | ICML | **Genie** | [Genie: generative interactive environments](https://proceedings.mlr.press/v235/bruce24a.html) | - | Not confirmed |
-| [46](#ref-46) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
-| [30](#ref-30) | 2025 | arXiv | **Cosmos** | [Cosmos world foundation model platform for physical AI](https://arxiv.org/abs/2501.03575v1) | - | [Code](https://github.com/NVIDIA/cosmos) / [Predict1](https://github.com/nvidia-cosmos/cosmos-predict1) |
-| [88](#ref-88) | 2025 | arXiv | **GigaWorld-0** | [Gigaworld-0: world models as data engine to empower embodied ai](https://arxiv.org/abs/2511.19861) | [Project (404 at last check)](https://gigaworld0.github.io/) | [Code](https://github.com/open-gigaai/giga-world-0) |
-| [91](#ref-91) | 2025 | Report / preprint | **GR00T N1.5** | [Gr00t n1.5: an improved open foundation model for generalist humanoid robots](https://research.nvidia.com/labs/gear/gr00t-n1_5/) | - | [Code](https://github.com/NVIDIA/Isaac-GR00T) |
-| [84](#ref-84) | 2026 | arXiv | **Kairos** | [Kairos: A regret-aware native world-action model stack for physical ai](https://arxiv.org/abs/2606.16533) | - | [Code](https://github.com/DAXIAORobotics/kairos) |
-| [85](#ref-85) | 2026 | Report / preprint | **Cosmos 3** | [Nvidia launches cosmos 3, the open frontier foundation model for physical ai](https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai) | - | - |
-| [86](#ref-86) | 2026 | arXiv | **Qwen-RobotWorld** | [Qwen-robotworld technical report: Unifying embodied world modeling through language-conditioned video generation](https://arxiv.org/abs/2606.17030) | - | - |
-| [87](#ref-87) | 2026 | arXiv | **Xiaomi-Robotics-U0** | [Xiaomi-robotics-u0: Unified embodied synthesis with world foundation model](https://arxiv.org/abs/2607.11643) | - | [Code](https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0) |
-| [89](#ref-89) | 2026 | arXiv | **Magic-W0** | [Magic-W0: A Structured World-Action Foundation Model for Physical Intelligence](https://arxiv.org/abs/2609.39870) | [Project](https://embodied.magiclab.top/works/wam/magic-w0/index.html) | [Code](https://github.com/MagiclabRobotics/Magic-W0) |
-| [90](#ref-90) | 2026 | arXiv | **InternW0** | [Internw0: A foundational physical world model for efficient real-world interactions](https://arxiv.org/abs/2609.27656) | - | - |
+| [50](#ref-50) | 2025 | arXiv | **V-JEPA 2 / V-JEPA 2-AC** | [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1) | - | [Code](https://github.com/facebookresearch/vjepa2) |
+| [31](#ref-31) | 2025 | arXiv | **Cosmos** | [Cosmos world foundation model platform for physical AI](https://arxiv.org/abs/2501.03575v1) | - | [Code](https://github.com/NVIDIA/cosmos) / [Predict1](https://github.com/nvidia-cosmos/cosmos-predict1) |
+| [97](#ref-97) | 2025 | arXiv | **GigaWorld-0** | [Gigaworld-0: world models as data engine to empower embodied ai](https://arxiv.org/abs/2511.19861) | [Project (404 at last check)](https://gigaworld0.github.io/) | [Code](https://github.com/open-gigaai/giga-world-0) |
+| [100](#ref-100) | 2025 | Report / preprint | **GR00T N1.5** | [Gr00t n1.5: an improved open foundation model for generalist humanoid robots](https://research.nvidia.com/labs/gear/gr00t-n1_5/) | - | [Code](https://github.com/NVIDIA/Isaac-GR00T) |
+| [92](#ref-92) | 2026 | arXiv | **Kairos** | [Kairos: A regret-aware native world-action model stack for physical ai](https://arxiv.org/abs/2606.16533) | - | [Code](https://github.com/DAXIAORobotics/kairos) |
+| [94](#ref-94) | 2026 | Report / preprint | **Cosmos 3** | [Nvidia launches cosmos 3, the open frontier foundation model for physical ai](https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai) | - | - |
+| [95](#ref-95) | 2026 | arXiv | **Qwen-RobotWorld** | [Qwen-robotworld technical report: Unifying embodied world modeling through language-conditioned video generation](https://arxiv.org/abs/2606.17030) | - | - |
+| [96](#ref-96) | 2026 | arXiv | **Xiaomi-Robotics-U0** | [Xiaomi-robotics-u0: Unified embodied synthesis with world foundation model](https://arxiv.org/abs/2607.11643) | - | [Code](https://github.com/XiaomiRobotics/Xiaomi-Robotics-U0) |
+| [98](#ref-98) | 2026 | arXiv | **Magic-W0** | [Magic-W0: A Structured World-Action Foundation Model for Physical Intelligence](https://arxiv.org/abs/2609.39870) | [Project](https://embodied.magiclab.top/works/wam/magic-w0/index.html) | [Code](https://github.com/MagiclabRobotics/Magic-W0) |
+| [99](#ref-99) | 2026 | arXiv | **InternW0** | [Internw0: A foundational physical world model for efficient real-world interactions](https://arxiv.org/abs/2609.27656) | - | - |
+| [19](#ref-19) | 2024 | Technical report | **Sora Technical Report** | [Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/) | - | - |
+| [93](#ref-93) | 2025 | NeurIPS | **RLVR-World** | [RLVR-World: training world models with reinforcement learning](https://arxiv.org/abs/2505.13934) | - | [Code](https://github.com/thuml/RLVR-World) |
+
 
 <a id="scenarios"></a>
 
@@ -366,32 +386,38 @@ Section IV-C.1: action-conditioned simulation, structured dynamics, and policy s
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project                                                    | Code |
 | --- | --- | --- | --- | --- |------------------------------------------------------------| --- |
-| [37](#ref-37) | 2023 | CoRL | **DayDreamer** | [DayDreamer: world models for physical robot learning](https://proceedings.mlr.press/v205/wu23c.html) | -                                                          | [Code](https://github.com/danijar/daydreamer) |
-| [24](#ref-24) | 2025 | ICCV | **GWM** | [GWM: towards scalable Gaussian world models for robotic manipulation](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_GWM_Towards_Scalable_Gaussian_World_Models_for_Robotic_Manipulation_ICCV_2025_paper.html) | [Project](https://gaussian-world-model.github.io/)         | [Code](https://github.com/Gaussian-World-Model/gaussianwm) |
-| [40](#ref-40) | 2025 | ICML | **DINO-WM** | [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html) | [Project](https://dino-wm.github.io/)                      | [Code](https://github.com/gaoyuezhou/dino_wm) |
-| [41](#ref-41) | 2025 | ICML | **SOLD** | [SOLD: slot object-centric latent dynamics models for relational manipulation learning from pixels](https://proceedings.mlr.press/v267/mosbach25a.html) | -                                                          | [Code](https://github.com/maltemosbach/sold) |
-| [57](#ref-57) | 2025 | arXiv | **RynnVLA-002** | [Rynnvla-002: a unified vision-language-action and world model](https://arxiv.org/abs/2511.17502) | -                                                          | [Code](https://github.com/alibaba-damo-academy/RynnVLA-002) |
-| [95](#ref-95) | 2025 | arXiv | **WristWorld** | [Wristworld: generating wrist-views via 4d world models for robotic manipulation](https://arxiv.org/abs/2510.07313) | -                                                          | - |
-| [96](#ref-96) | 2025 | NeurIPS | **Dyn-O** | [Dyn-o: building structured world models with object-centric representations](https://proceedings.neurips.cc/paper_files/paper/2025/file/b03b9ec80fc599bb5161746edff0f322-Paper-Conference.pdf) | -                                                          | - |
-| [35](#ref-35) | 2026 | arXiv | **RynnWorld-Teleop** | [RynnWorld-Teleop: an action-conditioned world model for digital teleoperation](https://arxiv.org/abs/2607.06558) | [Project](https://alibaba-damo-academy.github.io/RynnWorld-Teleop.github.io/) | [Code](https://github.com/alibaba-damo-academy/RynnWorld-Teleop) |
-| [21](#ref-21) | 2026 | arXiv | **DreamX-Phi 1.0** | [DreamX-Phi 1.0: action-conditioned video world model for robotic manipulation](https://arxiv.org/abs/2608.13489) | [Release status](https://github.com/AMAP-ML/DreamX-Phi)    | Pending release |
-| [58](#ref-58) | 2026 | arXiv | **τ0-WM** | [τ0-WM: A Unified Video-Action World Model for Robotic Manipulation](https://arxiv.org/abs/2606.01027) | [Project](https://tau0-wm.github.io/)                      | [Code](https://github.com/sii-research/tau-0-wm) |
-| [60](#ref-60) | 2026 | arXiv | **LingBot-VA** | [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998) | [Project](https://technology.robbyant.com/lingbot-va)      | [Code](https://github.com/Robbyant/lingbot-va) |
-| [61](#ref-61) | 2026 | arXiv | **OpenWAM** | [Openwam: an open, modular exploration towards systematic world-action model pretraining](https://arxiv.org/abs/2609.07398) | [Project](https://openwam-official.github.io/)             | [Code](https://github.com/OpenWAM-Official/OpenWAM) |
-| [62](#ref-62) | 2026 | arXiv | **ABot-M0.5** | [Abot-m0.5: unified mobility-and-manipulation world action model](https://arxiv.org/abs/2607.00678) | -                                                          | [Code](https://github.com/amap-cvlab/ABot-Manipulation) |
-| [63](#ref-63) | 2026 | arXiv | **LiLa-WAM** | [LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation](https://arxiv.org/abs/2608.03701) | [Project](https://teee000.github.io/LiLa-WAM-page)         | [Code](https://github.com/teee000/LiLa-WAM) |
-| [64](#ref-64) | 2026 | arXiv | **InternW0-Δ** | [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394) | [Project](https://internrobotics.github.io/InternW0-Delta/) | [Code](https://github.com/InternRobotics/InternW0-Delta) |
-| [65](#ref-65) | 2026 | arXiv | **Fast-WAM** | [Fast-wam: do world action models need test-time future imagination?](https://arxiv.org/abs/2603.16666) | [Project](https://yuantianyuan01.github.io/FastWAM/)       | [Code](https://github.com/yuantianyuan01/FastWAM) |
-| [68](#ref-68) | 2026 | arXiv | **VLAW** | [Vlaw: iterative co-improvement of vision-language-action policy and world model](https://arxiv.org/abs/2602.12063) | [Project](https://sites.google.com/view/vlaw-arxiv)        | [Code (WM post-training)](https://github.com/Robert-gyj/Ctrl-World) |
-| [69](#ref-69) | 2026 | arXiv | **World-VLA-Loop** | [World-vla-loop: closed-loop learning of video world model and vla policy](https://arxiv.org/abs/2602.06508) | -                                                          | - |
-| [70](#ref-70) | 2026 | arXiv | **WoVR** | [Wovr: world models as reliable simulators for post-training vla policies with rl](https://arxiv.org/abs/2602.13977) | -                                                          | - |
-| [92](#ref-92) | 2026 | arXiv | **GE-Sim 2.0** | [Ge-sim 2.0: a roadmap towards comprehensive closed-loop video world simulators for robotic manipulation](https://arxiv.org/abs/2605.27491) | -                                                          | - |
-| [93](#ref-93) | 2026 | arXiv | **BWM** | [Bwm: a low-cost high-fidelity world simulator for robot learning](https://arxiv.org/abs/2607.29302) | -                                                          | - |
-| [94](#ref-94) | 2026 | RA-L | **FlowDreamer** | [Flowdreamer: a rgb-d world model with flow-based motion representations for robot manipulation](https://arxiv.org/abs/2505.10075) | [Project](https://sharinka0715.github.io/FlowDreamer/)     | [Code](https://github.com/sharinka0715/FlowDreamer) |
-| [97](#ref-97) | 2026 | arXiv | **WorldScape Policy 2.0** | [Worldscape policy 2.0: empowering steerable world action modeling with reasoning-augmented memory](https://arxiv.org/abs/2607.18840) | -                                                          | - |
-| [53](#ref-53) | 2025 | arXiv | **DreamGen** | [Dreamgen: Unlocking generalization in robot learning through video world models](https://arxiv.org/abs/2505.12705) | [Project](https://research.nvidia.com/labs/gear/dreamgen/) | [Code](https://github.com/NVIDIA/GR00T-Dreams) |
-| [54](#ref-54) | 2026 | ICRA | **Dream2Flow** | [Dream2flow: Bridging video generation and open-world manipulation with 3d object flow](https://doi.org/10.1109/ICRA57385.2026.11697043) | [Project](https://dream2flow.github.io/)                   | [Code](https://github.com/KDharmarajanDev/Dream2Flow) |
-| [59](#ref-59) | 2026 | CVPR | **Motus** | [Motus: A unified latent action world model](https://arxiv.org/abs/2512.13030) | [Project](https://motus-robotics.github.io/motus)          | [Code](https://github.com/thu-ml/Motus) |
+| [39](#ref-39) | 2023 | CoRL | **DayDreamer** | [DayDreamer: world models for physical robot learning](https://proceedings.mlr.press/v205/wu23c.html) | -                                                          | [Code](https://github.com/danijar/daydreamer) |
+| [25](#ref-25) | 2025 | ICCV | **GWM** | [GWM: towards scalable Gaussian world models for robotic manipulation](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_GWM_Towards_Scalable_Gaussian_World_Models_for_Robotic_Manipulation_ICCV_2025_paper.html) | [Project](https://gaussian-world-model.github.io/)         | [Code](https://github.com/Gaussian-World-Model/gaussianwm) |
+| [42](#ref-42) | 2025 | ICML | **DINO-WM** | [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html) | [Project](https://dino-wm.github.io/)                      | [Code](https://github.com/gaoyuezhou/dino_wm) |
+| [43](#ref-43) | 2025 | ICML | **SOLD** | [SOLD: slot object-centric latent dynamics models for relational manipulation learning from pixels](https://proceedings.mlr.press/v267/mosbach25a.html) | -                                                          | [Code](https://github.com/maltemosbach/sold) |
+| [64](#ref-64) | 2025 | arXiv | **RynnVLA-002** | [Rynnvla-002: a unified vision-language-action and world model](https://arxiv.org/abs/2511.17502) | -                                                          | [Code](https://github.com/alibaba-damo-academy/RynnVLA-002) |
+| [104](#ref-104) | 2025 | arXiv | **WristWorld** | [Wristworld: generating wrist-views via 4d world models for robotic manipulation](https://arxiv.org/abs/2510.07313) | -                                                          | - |
+| [105](#ref-105) | 2025 | NeurIPS | **Dyn-O** | [Dyn-o: building structured world models with object-centric representations](https://proceedings.neurips.cc/paper_files/paper/2025/file/b03b9ec80fc599bb5161746edff0f322-Paper-Conference.pdf) | -                                                          | - |
+| [37](#ref-37) | 2026 | arXiv | **RynnWorld-Teleop** | [RynnWorld-Teleop: an action-conditioned world model for digital teleoperation](https://arxiv.org/abs/2607.06558) | [Project](https://alibaba-damo-academy.github.io/RynnWorld-Teleop.github.io/) | [Code](https://github.com/alibaba-damo-academy/RynnWorld-Teleop) |
+| [22](#ref-22) | 2026 | arXiv | **DreamX-Phi 1.0** | [DreamX-Phi 1.0: action-conditioned video world model for robotic manipulation](https://arxiv.org/abs/2608.13489) | [Release status](https://github.com/AMAP-ML/DreamX-Phi)    | Pending release |
+| [65](#ref-65) | 2026 | arXiv | **τ0-WM** | [τ0-WM: A Unified Video-Action World Model for Robotic Manipulation](https://arxiv.org/abs/2606.01027) | [Project](https://tau0-wm.github.io/)                      | [Code](https://github.com/sii-research/tau-0-wm) |
+| [67](#ref-67) | 2026 | arXiv | **LingBot-VA** | [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998) | [Project](https://technology.robbyant.com/lingbot-va)      | [Code](https://github.com/Robbyant/lingbot-va) |
+| [69](#ref-69) | 2026 | arXiv | **OpenWAM** | [Openwam: an open, modular exploration towards systematic world-action model pretraining](https://arxiv.org/abs/2609.07398) | [Project](https://openwam-official.github.io/)             | [Code](https://github.com/OpenWAM-Official/OpenWAM) |
+| [70](#ref-70) | 2026 | arXiv | **ABot-M0.5** | [Abot-m0.5: unified mobility-and-manipulation world action model](https://arxiv.org/abs/2607.00678) | -                                                          | [Code](https://github.com/amap-cvlab/ABot-Manipulation) |
+| [71](#ref-71) | 2026 | arXiv | **LiLa-WAM** | [LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation](https://arxiv.org/abs/2608.03701) | [Project](https://teee000.github.io/LiLa-WAM-page)         | [Code](https://github.com/teee000/LiLa-WAM) |
+| [72](#ref-72) | 2026 | arXiv | **InternW0-Δ** | [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394) | [Project](https://internrobotics.github.io/InternW0-Delta/) | [Code](https://github.com/InternRobotics/InternW0-Delta) |
+| [73](#ref-73) | 2026 | arXiv | **Fast-WAM** | [Fast-wam: do world action models need test-time future imagination?](https://arxiv.org/abs/2603.16666) | [Project](https://yuantianyuan01.github.io/FastWAM/)       | [Code](https://github.com/yuantianyuan01/FastWAM) |
+| [76](#ref-76) | 2026 | arXiv | **VLAW** | [Vlaw: iterative co-improvement of vision-language-action policy and world model](https://arxiv.org/abs/2602.12063) | [Project](https://sites.google.com/view/vlaw-arxiv)        | [Code (WM post-training)](https://github.com/Robert-gyj/Ctrl-World) |
+| [77](#ref-77) | 2026 | arXiv | **World-VLA-Loop** | [World-vla-loop: closed-loop learning of video world model and vla policy](https://arxiv.org/abs/2602.06508) | -                                                          | - |
+| [78](#ref-78) | 2026 | arXiv | **WoVR** | [Wovr: world models as reliable simulators for post-training vla policies with rl](https://arxiv.org/abs/2602.13977) | -                                                          | - |
+| [101](#ref-101) | 2026 | arXiv | **GE-Sim 2.0** | [Ge-sim 2.0: a roadmap towards comprehensive closed-loop video world simulators for robotic manipulation](https://arxiv.org/abs/2605.27491) | -                                                          | - |
+| [102](#ref-102) | 2026 | arXiv | **BWM** | [Bwm: a low-cost high-fidelity world simulator for robot learning](https://arxiv.org/abs/2607.29302) | -                                                          | - |
+| [103](#ref-103) | 2026 | RA-L | **FlowDreamer** | [Flowdreamer: a rgb-d world model with flow-based motion representations for robot manipulation](https://arxiv.org/abs/2505.10075) | [Project](https://sharinka0715.github.io/FlowDreamer/)     | [Code](https://github.com/sharinka0715/FlowDreamer) |
+| [106](#ref-106) | 2026 | arXiv | **WorldScape Policy 2.0** | [Worldscape policy 2.0: empowering steerable world action modeling with reasoning-augmented memory](https://arxiv.org/abs/2607.18840) | -                                                          | - |
+| [58](#ref-58) | 2025 | arXiv | **DreamGen** | [Dreamgen: Unlocking generalization in robot learning through video world models](https://arxiv.org/abs/2505.12705) | [Project](https://research.nvidia.com/labs/gear/dreamgen/) | [Code](https://github.com/NVIDIA/GR00T-Dreams) |
+| [59](#ref-59) | 2026 | ICRA | **Dream2Flow** | [Dream2flow: Bridging video generation and open-world manipulation with 3d object flow](https://doi.org/10.1109/ICRA57385.2026.11697043) | [Project](https://dream2flow.github.io/)                   | [Code](https://github.com/KDharmarajanDev/Dream2Flow) |
+| [66](#ref-66) | 2026 | CVPR | **Motus** | [Motus: A unified latent action world model](https://arxiv.org/abs/2512.13030) | [Project](https://motus-robotics.github.io/motus)          | [Code](https://github.com/thu-ml/Motus) |
+| [44](#ref-44) | 2025 | Frontiers in Neurorobotics | **FOCUS** | [Focus: object-centric world models for robotic manipulation](https://doi.org/10.3389/fnbot.2025.1585386) | [Project](https://focus-manipulation.github.io/) | [Code](https://github.com/StefanoFerraro/FOCUS) |
+| [56](#ref-56) | 2026 | arXiv | **MoWM** | [MoWM: mixture-of-world-models for embodied planning via latent-to-pixel feature modulation](https://arxiv.org/abs/2509.21797) | - | [Code](https://github.com/tsinghua-fib-lab/MoWM) |
+| [62](#ref-62) | 2025 | arXiv | **NORA-1.5** | [NORA-1.5: a vision-language-action model trained using world model- and action-based preference rewards](https://arxiv.org/abs/2511.14659v1) | [Project](https://declare-lab.github.io/nora-1.5) | [Code](https://github.com/declare-lab/nora-1.5) |
+| [63](#ref-63) | 2025 | arXiv | **WorldVLA** | [Worldvla: towards autoregressive action world model](https://arxiv.org/abs/2506.21539) | - | - |
+| [68](#ref-68) | 2026 | arXiv | **LingBot-VA 2.0** | [Native video-action pretraining for generalizable robot control](https://arxiv.org/abs/2607.08639) | - | - |
+
 
 
 <a id="driving"></a>
@@ -402,17 +428,23 @@ Section IV-C.2: driving prediction, occupancy, simulation, adaptation, and actio
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [106](#ref-106) | 2023 | arXiv | **UniWorld** | [Uniworld: autonomous driving pre-training via world models](https://arxiv.org/abs/2308.07234) | - | - |
+| [119](#ref-119) | 2023 | arXiv | **UniWorld** | [Uniworld: autonomous driving pre-training via world models](https://arxiv.org/abs/2308.07234) | - | - |
 | [10](#ref-10) | 2024 | NeurIPS | **Vista** | [Vista: a generalizable driving world model with high fidelity and versatile controllability](https://arxiv.org/abs/2405.17398) | [Project](https://opendrivelab.com/Vista/) | [Code](https://github.com/OpenDriveLab/Vista) |
 | [9](#ref-9) | 2024 | CVPR | **Drive-WM** | [Driving into the future: multiview visual forecasting and planning with world model for autonomous driving](https://arxiv.org/abs/2311.17918) | [Project](https://drive-wm.github.io/) | [Code](https://github.com/BraveGroup/Drive-WM) |
-| [105](#ref-105) | 2024 | ICLR | **Copilot4D** | [Copilot4d: Learning unsupervised world models for autonomous driving via discrete diffusion](https://proceedings.iclr.cc/paper_files/paper/2024/file/1d41343cf93afd6456db3d1820ce1a58-Paper-Conference.pdf) | - | - |
-| [107](#ref-107) | 2024 | ECCV | **DriveDreamer** | [DriveDreamer: towards real-world-driven world models for autonomous driving](https://mlanthology.org/eccv/2024/wang2024eccv-drivedreamer/) | - | [Code](https://github.com/JeffWang987/DriveDreamer) |
-| [67](#ref-67) | 2025 | ICLR | **AdaWM** | [Adawm: Adaptive world model based planning for autonomous driving](https://proceedings.iclr.cc/paper_files/paper/2025/file/d4c745dcbaf8ef0d7e145754e31b1516-Paper-Conference.pdf) | - | - |
-| [108](#ref-108) | 2025 | arXiv | **Alpamayo-R1** | [Alpamayo-r1: bridging reasoning and action prediction for generalizable autonomous driving in the long tail](https://arxiv.org/abs/2511.00088) | - | - |
-| [109](#ref-109) | 2026 | arXiv | **NVIDIA OmniDreams** | [Nvidia omnidreams: Real-time generative world model for closed-loop autonomous vehicle simulation](https://arxiv.org/abs/2606.03159) | - | - |
-| [110](#ref-110) | 2026 | Report / preprint | **Waymo World Model** | [The waymo world model: A new frontier for autonomous driving simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/) | - | - |
-| [111](#ref-111) | 2026 | arXiv | **Xiaomi Auto World Model** | [Xiaomi auto world model: A joint world model integrating reconstruction and generation for autonomous driving](https://arxiv.org/abs/2605.18137) | - | - |
-| [27](#ref-27) | - | Unresolved | **UniSim (Sensor Simulation)** | - | - | - |
+| [118](#ref-118) | 2024 | ICLR | **Copilot4D** | [Copilot4d: Learning unsupervised world models for autonomous driving via discrete diffusion](https://proceedings.iclr.cc/paper_files/paper/2024/file/1d41343cf93afd6456db3d1820ce1a58-Paper-Conference.pdf) | - | - |
+| [120](#ref-120) | 2024 | ECCV | **DriveDreamer** | [DriveDreamer: towards real-world-driven world models for autonomous driving](https://mlanthology.org/eccv/2024/wang2024eccv-drivedreamer/) | - | [Code](https://github.com/JeffWang987/DriveDreamer) |
+| [75](#ref-75) | 2025 | ICLR | **AdaWM** | [Adawm: Adaptive world model based planning for autonomous driving](https://proceedings.iclr.cc/paper_files/paper/2025/file/d4c745dcbaf8ef0d7e145754e31b1516-Paper-Conference.pdf) | - | - |
+| [122](#ref-122) | 2025 | arXiv | **Alpamayo-R1** | [Alpamayo-r1: bridging reasoning and action prediction for generalizable autonomous driving in the long tail](https://arxiv.org/abs/2511.00088) | - | - |
+| [123](#ref-123) | 2026 | arXiv | **NVIDIA OmniDreams** | [Nvidia omnidreams: Real-time generative world model for closed-loop autonomous vehicle simulation](https://arxiv.org/abs/2606.03159) | - | - |
+| [124](#ref-124) | 2026 | Report / preprint | **Waymo World Model** | [The waymo world model: A new frontier for autonomous driving simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/) | - | - |
+| [125](#ref-125) | 2026 | arXiv | **Xiaomi Auto World Model** | [Xiaomi auto world model: A joint world model integrating reconstruction and generation for autonomous driving](https://arxiv.org/abs/2605.18137) | - | - |
+| [28](#ref-28) | - | Unresolved | **UniSim (Sensor Simulation)** | - | - | - |
+| [114](#ref-114) | 2023 | arXiv | **GAIA-1** | [GAIA-1: A generative world model for autonomous driving](https://arxiv.org/abs/2309.17080) | - | - |
+| [115](#ref-115) | 2025 | CVPR | **SceneDiffuser++** | [Scenediffuser++: city-scale traffic simulation via a generative world model](https://openaccess.thecvf.com/content/CVPR2025/html/Tan_SceneDiffuser_City-Scale_Traffic_Simulation_via_a_Generative_World_Model_CVPR_2025_paper.html) | - | - |
+| [116](#ref-116) | 2025 | CVPR | **GaussianWorld** | [Gaussianworld: gaussian world model for streaming 3d occupancy prediction](https://arxiv.org/abs/2412.10373) | - | [Code](https://github.com/zuosc19/GaussianWorld) |
+| [117](#ref-117) | 2024 | ECCV | **OccWorld** | [Occworld: learning a 3d occupancy world model for autonomous driving](https://arxiv.org/abs/2311.16038) | [Project](https://wzzheng.net/OccWorld/) | [Code](https://github.com/wzzheng/OccWorld) |
+| [121](#ref-121) | 2025 | ICLR | **LAW** | [Enhancing end-to-end autonomous driving with latent world model](https://proceedings.iclr.cc/paper_files/paper/2025/hash/6aa4967920e495e90aeeaa3acf18d019-Abstract-Conference.html) | - | [Code](https://github.com/BraveGroup/LAW) |
+
 
 
 <a id="virtual"></a>
@@ -423,22 +455,22 @@ Section IV-C.3: interactive visual environments and agents trained with learned 
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [124](#ref-124) | 2020 | ICLR | **SimPLe** | [Model-Based Reinforcement Learning for Atari](https://arxiv.org/abs/1903.00374) | - | - |
-| [42](#ref-42) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
-| [26](#ref-26) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
-| [31](#ref-31) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
-| [32](#ref-32) | 2024 | NeurIPS | **iVideoGPT** | [iVideoGPT: interactive VideoGPTs are scalable world models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | - | [Code](https://github.com/thuml/iVideoGPT) |
+| [141](#ref-141) | 2020 | ICLR | **SimPLe** | [Model-Based Reinforcement Learning for Atari](https://arxiv.org/abs/1903.00374) | - | - |
+| [45](#ref-45) | 2023 | ICLR | **IRIS** | [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb) | - | [Code](https://github.com/eloialonso/iris) |
+| [27](#ref-27) | 2024 | Report / preprint | **Genie 2** | [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/) | - | Not confirmed |
+| [32](#ref-32) | 2024 | NeurIPS | **DIAMOND** | [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html) | - | [Code](https://github.com/eloialonso/diamond) |
+| [33](#ref-33) | 2024 | NeurIPS | **iVideoGPT** | [iVideoGPT: interactive VideoGPTs are scalable world models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | - | [Code](https://github.com/thuml/iVideoGPT) |
 | [11](#ref-11) | 2024 | ICML | **Genie** | [Genie: generative interactive environments](https://proceedings.mlr.press/v235/bruce24a.html) | - | Not confirmed |
-| [120](#ref-120) | 2024 | Report / preprint | **Oasis** | [Oasis: a universe in a transformer](https://oasis-model.github.io/) | [Project](https://oasis-model.github.io/) | [Code](https://github.com/etched-ai/open-oasis) |
-| [25](#ref-25) | 2025 | NeurIPS | **Interactive Video World Models** | [Learning world models for interactive video generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html) | - | [Code](https://github.com/yeyutaihan/vrag) |
+| [137](#ref-137) | 2024 | Report / preprint | **Oasis** | [Oasis: a universe in a transformer](https://oasis-model.github.io/) | [Project](https://oasis-model.github.io/) | [Code](https://github.com/etched-ai/open-oasis) |
+| [26](#ref-26) | 2025 | NeurIPS | **Interactive Video World Models** | [Learning world models for interactive video generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html) | - | [Code](https://github.com/yeyutaihan/vrag) |
 | [12](#ref-12) | 2025 | ICML | **AdaWorld** | [AdaWorld: learning adaptable world models with latent actions](https://proceedings.mlr.press/v267/gao25u.html) | [Project](https://adaptable-world-model.github.io/) | [Code](https://github.com/Little-Podi/AdaWorld) |
-| [44](#ref-44) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
-| [45](#ref-45) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
-| [119](#ref-119) | 2025 | ICLR | **GameNGen** | [Diffusion models are real-time game engines](https://arxiv.org/abs/2408.14837) | - | - |
-| [122](#ref-122) | 2025 | Report / preprint | **Genie 3** | [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | - | - |
-| [29](#ref-29) | 2026 | arXiv | **Infinite Worlds** | [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534) | [Project](https://technology.robbyant.com/lingbot-world-v2) | [Code](https://github.com/Robbyant/lingbot-world-v2) |
-| [121](#ref-121) | 2026 | arXiv | **Simulus** | [Simulus: combining improvements in sample-efficient world model agents](https://arxiv.org/abs/2502.11537) | - | - |
-| [123](#ref-123) | 2026 | arXiv | **HY-World 2.0** | [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268) | - | - |
+| [47](#ref-47) | 2025 | ICLR | **TWISTER** | [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html) | - | [Code](https://github.com/burchim/TWISTER) |
+| [48](#ref-48) | 2025 | ICLR | **Drama** | [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html) | - | [Code](https://github.com/realwenlongwang/Drama) |
+| [136](#ref-136) | 2025 | ICLR | **GameNGen** | [Diffusion models are real-time game engines](https://arxiv.org/abs/2408.14837) | - | - |
+| [139](#ref-139) | 2025 | Report / preprint | **Genie 3** | [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | - | - |
+| [30](#ref-30) | 2026 | arXiv | **Infinite Worlds** | [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534) | [Project](https://technology.robbyant.com/lingbot-world-v2) | [Code](https://github.com/Robbyant/lingbot-world-v2) |
+| [138](#ref-138) | 2026 | arXiv | **Simulus** | [Simulus: combining improvements in sample-efficient world model agents](https://arxiv.org/abs/2502.11537) | - | - |
+| [140](#ref-140) | 2026 | arXiv | **HY-World 2.0** | [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268) | - | - |
 
 <a id="datasets"></a>
 
@@ -452,14 +484,14 @@ Training data, policy benchmarks, and world-model evaluation suites are listed s
 
 | Ref.          | Resource              | Type / Content                                     | Use in the Survey                                 | Paper / Report                                            | Data / Toolkit                                                                                                           |
 | ------------- | --------------------- | -------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| [76](#ref-76) | **Ego4D**             | Egocentric video and activity annotations          | Human activity and visual pretraining             | [Source](https://arxiv.org/abs/2110.07058)                | [Access](https://ego4d-data.org/)                                                                                        |
-| [77](#ref-77) | **EgoDex**            | Egocentric video with hand/head motion supervision | Dexterous manipulation learning                   | [Source](https://arxiv.org/abs/2505.11709)                | [Access](https://github.com/apple-aiml-research/ml-egodex)                                                               |
-| [78](#ref-78) | **EPIC-KITCHENS-100** | Egocentric kitchen activities                      | Action recognition and anticipation               | [Source](https://doi.org/10.1007/s11263-021-01531-2)      | [Annotations](https://github.com/epic-kitchens/epic-kitchens-100-annotations) / [Data](https://epic-kitchens.github.io/) |
-| [79](#ref-79) | **Ego-Exo4D**         | Synchronized first- and third-person views         | Cross-view understanding of skilled activity      | [Source](https://arxiv.org/abs/2311.18259)                | [Access](https://ego-exo4d-data.org/)                                                                                    |
-| [80](#ref-80) | **HOI4D**             | 4D egocentric human-object interaction             | Geometry and manipulation-related interaction     | [Source](https://arxiv.org/abs/2203.01577)                | [Access](https://hoi4d.github.io/)                                                                                       |
-| [81](#ref-81) | **Xperience-10M**     | Human experience data                              | Embodied learning; refer to release documentation | [Source](https://ropedia.com/blog/20260316_xperience_10m) | [Data](https://huggingface.co/datasets/ropedia-ai/xperience-10m)                                                         |
-| [82](#ref-82) | **EgoLive**           | Real-world egocentric tasks                        | Human-task video pretraining                      | [Source](https://arxiv.org/abs/2604.23570)                | -                                                                                                                        |
-| [83](#ref-83) | **EgoLife**           | Long-duration multimodal daily-life recordings     | Long-context understanding and memory             | [Source](https://arxiv.org/abs/2503.03803)                | [Access](https://egolife-ai.github.io/)                                                                                  |
+| [84](#ref-84) | **Ego4D**             | Egocentric video and activity annotations          | Human activity and visual pretraining             | [Source](https://arxiv.org/abs/2110.07058)                | [Access](https://ego4d-data.org/)                                                                                        |
+| [85](#ref-85) | **EgoDex**            | Egocentric video with hand/head motion supervision | Dexterous manipulation learning                   | [Source](https://arxiv.org/abs/2505.11709)                | [Access](https://github.com/apple-aiml-research/ml-egodex)                                                               |
+| [86](#ref-86) | **EPIC-KITCHENS-100** | Egocentric kitchen activities                      | Action recognition and anticipation               | [Source](https://doi.org/10.1007/s11263-021-01531-2)      | [Annotations](https://github.com/epic-kitchens/epic-kitchens-100-annotations) / [Data](https://epic-kitchens.github.io/) |
+| [87](#ref-87) | **Ego-Exo4D**         | Synchronized first- and third-person views         | Cross-view understanding of skilled activity      | [Source](https://arxiv.org/abs/2311.18259)                | [Access](https://ego-exo4d-data.org/)                                                                                    |
+| [88](#ref-88) | **HOI4D**             | 4D egocentric human-object interaction             | Geometry and manipulation-related interaction     | [Source](https://arxiv.org/abs/2203.01577)                | [Access](https://hoi4d.github.io/)                                                                                       |
+| [89](#ref-89) | **Xperience-10M**     | Human experience data                              | Embodied learning; refer to release documentation | [Source](https://ropedia.com/blog/20260316_xperience_10m) | [Data](https://huggingface.co/datasets/ropedia-ai/xperience-10m)                                                         |
+| [90](#ref-90) | **EgoLive**           | Real-world egocentric tasks                        | Human-task video pretraining                      | [Source](https://arxiv.org/abs/2604.23570)                | -                                                                                                                        |
+| [91](#ref-91) | **EgoLife**           | Long-duration multimodal daily-life recordings     | Long-context understanding and memory             | [Source](https://arxiv.org/abs/2503.03803)                | [Access](https://egolife-ai.github.io/)                                                                                  |
 
 <a id="robot-data"></a>
 
@@ -467,13 +499,13 @@ Training data, policy benchmarks, and world-model evaluation suites are listed s
 
 | Ref. | Resource | Type / Content | Use in the Survey | Paper / Report | Data / Toolkit |
 | --- | --- | --- | --- | --- | --- |
-| [98](#ref-98) | **WorldArena** | World-model benchmark | Perception and functional utility | [Source](https://www.sciencedirect.com/science/article/pii/S2666651026000136) / [arXiv](https://arxiv.org/abs/2602.08971) | [Code](https://github.com/tsinghua-fib-lab/WorldArena) / [Data](https://huggingface.co/datasets/WorldArena/WorldArena_Robotwin2.0) |
-| [99](#ref-99) | **WorldArena 2.0** | Multimodal and interactive WM benchmark | Visuotactile evaluation, online RL, sim-to-real | [Source](https://arxiv.org/abs/2605.17912) | [Access](https://huggingface.co/datasets/WorldArena/WorldArena2.0/tree/main) |
-| [100](#ref-100) | **RoboChallenge** | Real-robot policy benchmark | Embodied-policy evaluation | [Source](https://arxiv.org/abs/2510.17950) | [Evaluation examples](https://github.com/RoboChallenge/RoboChallengeInference) |
-| [101](#ref-101) | **RoboCasa365** | Simulation framework and demonstrations | Generalist robot training and evaluation | [Source](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html) | [Access](https://github.com/robocasa/robocasa) |
-| [102](#ref-102) | **LIBERO-Plus** | VLA robustness benchmark | Perturbed observation, instruction, and environment conditions | [Source](https://www.openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html) / [arXiv](https://arxiv.org/abs/2510.13626) | [Access](https://github.com/sylvestf/LIBERO-plus) |
-| [103](#ref-103) | **RoboTwin 2.0** | Bimanual simulator, data generator, benchmark | Domain randomization and manipulation | [Source](https://arxiv.org/abs/2506.18088) | [Access](https://robotwin-platform.github.io/) |
-| [56](#ref-56) | **MoSim** | Physical motion data and learned simulator | State prediction and model-based RL | [Source](https://arxiv.org/abs/2504.07095) | [Access](https://huggingface.co/datasets/wujiss1/MoSim_Dataset) |
+| [107](#ref-107) | **WorldArena** | World-model benchmark | Perception and functional utility | [Source](https://www.sciencedirect.com/science/article/pii/S2666651026000136) / [arXiv](https://arxiv.org/abs/2602.08971) | [Code](https://github.com/tsinghua-fib-lab/WorldArena) / [Data](https://huggingface.co/datasets/WorldArena/WorldArena_Robotwin2.0) |
+| [108](#ref-108) | **WorldArena 2.0** | Multimodal and interactive WM benchmark | Visuotactile evaluation, online RL, sim-to-real | [Source](https://arxiv.org/abs/2605.17912) | [Access](https://huggingface.co/datasets/WorldArena/WorldArena2.0/tree/main) |
+| [109](#ref-109) | **RoboChallenge** | Real-robot policy benchmark | Embodied-policy evaluation | [Source](https://arxiv.org/abs/2510.17950) | [Evaluation examples](https://github.com/RoboChallenge/RoboChallengeInference) |
+| [110](#ref-110) | **RoboCasa365** | Simulation framework and demonstrations | Generalist robot training and evaluation | [Source](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html) | [Access](https://github.com/robocasa/robocasa) |
+| [111](#ref-111) | **LIBERO-Plus** | VLA robustness benchmark | Perturbed observation, instruction, and environment conditions | [Source](https://www.openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html) / [arXiv](https://arxiv.org/abs/2510.13626) | [Access](https://github.com/sylvestf/LIBERO-plus) |
+| [112](#ref-112) | **RoboTwin 2.0** | Bimanual simulator, data generator, benchmark | Domain randomization and manipulation | [Source](https://arxiv.org/abs/2506.18088) | [Access](https://robotwin-platform.github.io/) |
+| [61](#ref-61) | **MoSim** | Physical motion data and learned simulator | State prediction and model-based RL | [Source](https://arxiv.org/abs/2504.07095) | [Access](https://huggingface.co/datasets/wujiss1/MoSim_Dataset) |
 
 <a id="driving-data"></a>
 
@@ -481,13 +513,17 @@ Training data, policy benchmarks, and world-model evaluation suites are listed s
 
 | Ref. | Resource | Type / Content | Use in the Survey | Paper / Report | Data / Toolkit |
 | --- | --- | --- | --- | --- | --- |
-| [117](#ref-117) | **nuScenes** | Multimodal driving dataset | Perception and future-scene modeling | [Source](https://arxiv.org/abs/1903.11027) | [Access](https://www.nuscenes.org/) |
-| [118](#ref-118) | **Waymo Open Motion Dataset** | Interactive motion dataset | Multi-agent trajectory forecasting | [Source](https://arxiv.org/abs/2104.10133) | [Access](https://waymo.com/open/) |
-| [115](#ref-115) | **nuPlan** | Closed-loop planning dataset and toolkit | Planning and simulation | [Source](https://arxiv.org/abs/2106.11810) | [Access](https://github.com/NVlabs/nuplan-devkit) |
-| [116](#ref-116) | **LingoQA** | Driving video question answering | Language-grounded driving understanding | [Source](https://arxiv.org/abs/2312.14115) | [Access](https://github.com/wayveai/LingoQA) |
-| [114](#ref-114) | **CARLA Leaderboard 2.0** | Closed-loop driving leaderboard | Driving score, infractions, route completion | [Source](https://leaderboard.carla.org/evaluation_v2_0/) | [Access](https://leaderboard.carla.org/evaluation_v2_0/) |
-| [112](#ref-112) | **DrivingGen** | Generative driving-video benchmark | Visual quality, temporal consistency, trajectory alignment | [Source](https://arxiv.org/abs/2601.01528) | [Access](https://drivinggen-bench.github.io/) |
-| [113](#ref-113) | **WorldLens** | Driving world-model evaluation suite | Generation, reconstruction, action following, downstream utility, human preference | [Source](https://arxiv.org/abs/2512.10958) | [Access](https://github.com/worldbench/WorldLens) |
+| [134](#ref-134) | **nuScenes** | Multimodal driving dataset | Perception and future-scene modeling | [Source](https://arxiv.org/abs/1903.11027) | [Access](https://www.nuscenes.org/) |
+| [135](#ref-135) | **Waymo Open Motion Dataset** | Interactive motion dataset | Multi-agent trajectory forecasting | [Source](https://arxiv.org/abs/2104.10133) | [Access](https://waymo.com/open/) |
+| [132](#ref-132) | **nuPlan** | Closed-loop planning dataset and toolkit | Planning and simulation | [Source](https://arxiv.org/abs/2106.11810) | [Access](https://github.com/NVlabs/nuplan-devkit) |
+| [133](#ref-133) | **LingoQA** | Driving video question answering | Language-grounded driving understanding | [Source](https://arxiv.org/abs/2312.14115) | [Access](https://github.com/wayveai/LingoQA) |
+| [131](#ref-131) | **CARLA Leaderboard 2.0** | Closed-loop driving leaderboard | Driving score, infractions, route completion | [Source](https://leaderboard.carla.org/evaluation_v2_0/) | [Access](https://leaderboard.carla.org/evaluation_v2_0/) |
+| [128](#ref-128) | **DrivingGen** | Generative driving-video benchmark | Visual quality, temporal consistency, trajectory alignment | [Source](https://arxiv.org/abs/2601.01528) | [Access](https://drivinggen-bench.github.io/) |
+| [129](#ref-129) | **WorldLens** | Driving world-model evaluation suite | Generation, reconstruction, action following, downstream utility, human preference | [Source](https://arxiv.org/abs/2512.10958) | [Access](https://github.com/worldbench/WorldLens) |
+| [126](#ref-126) | **Occ3D** | 3D occupancy dataset and benchmark | Occupancy estimation; not direct action-conditioned simulation evaluation | [Source](https://arxiv.org/abs/2304.14365) | [Access](https://tsinghua-mars-lab.github.io/Occ3D/) |
+| [127](#ref-127) | **UniOcc** | Unified occupancy prediction and forecasting benchmark | Occupancy, flow, and cooperative forecasting | [Source](https://uniocc.github.io/) | [Access](https://uniocc.github.io/) |
+| [130](#ref-130) | **CARLA Simulator** | Open urban driving simulator | Simulation infrastructure for training and closed-loop evaluation | [Source](https://proceedings.mlr.press/v78/dosovitskiy17a.html) | - |
+
 
 <a id="wm-benchmarks"></a>
 
@@ -495,12 +531,12 @@ Training data, policy benchmarks, and world-model evaluation suites are listed s
 
 | Ref. | Resource | Type / Content | Use in the Survey | Paper / Report | Data / Toolkit |
 | --- | --- | --- | --- | --- | --- |
-| [47](#ref-47) | **4DWorldBench** | 3D/4D generation benchmark | Visual quality, alignment, physical realism, consistency | [Source](https://arxiv.org/abs/2511.19836) | [Project](https://yeppp27.github.io/4DWorldBench.github.io/) / [Code](https://github.com/yeppp27/4dworldbench_code) |
-| [104](#ref-104) | **WorldModelBench** | Video world-model benchmark | Instruction following, common sense, physical adherence | [Source](https://arxiv.org/abs/2502.20694) | [Access](https://github.com/WorldModelBench-Team/WorldModelBench) |
-| [125](#ref-125) | **iWorld-Bench** | Interactive world-model benchmark | Action-conditioned interaction and task performance | [Source](https://proceedings.mlr.press/v306/fang26l.html) | [Access](https://huggingface.co/datasets/EmbodiedCity/iWorld-Bench-Dataset) |
-| [126](#ref-126) | **WorldRoamBench** | Open-world interactive benchmark | Long-horizon stability | [Source](https://arxiv.org/abs/2606.31672) | [Project](https://worldroam.amap.com/) |
-| [127](#ref-127) | **PlayWorld** | Agent-player benchmark | Long-horizon objectives | [Source](https://arxiv.org/abs/2608.13552) | [Access](https://github.com/hku-sail/PlayWorld) |
-| [128](#ref-128) | **Craftax** | Open-ended RL environment | Exploration, progression, and control | [Source](https://proceedings.mlr.press/v235/matthews24a.html) | [Access](https://github.com/MichaelTMatthews/Craftax) |
+| [51](#ref-51) | **4DWorldBench** | 3D/4D generation benchmark | Visual quality, alignment, physical realism, consistency | [Source](https://arxiv.org/abs/2511.19836) | [Project](https://yeppp27.github.io/4DWorldBench.github.io/) / [Code](https://github.com/yeppp27/4dworldbench_code) |
+| [113](#ref-113) | **WorldModelBench** | Video world-model benchmark | Instruction following, common sense, physical adherence | [Source](https://arxiv.org/abs/2502.20694) | [Access](https://github.com/WorldModelBench-Team/WorldModelBench) |
+| [142](#ref-142) | **iWorld-Bench** | Interactive world-model benchmark | Action-conditioned interaction and task performance | [Source](https://proceedings.mlr.press/v306/fang26l.html) | [Access](https://huggingface.co/datasets/EmbodiedCity/iWorld-Bench-Dataset) |
+| [143](#ref-143) | **WorldRoamBench** | Open-world interactive benchmark | Long-horizon stability | [Source](https://arxiv.org/abs/2606.31672) | [Project](https://worldroam.amap.com/) |
+| [144](#ref-144) | **PlayWorld** | Agent-player benchmark | Long-horizon objectives | [Source](https://arxiv.org/abs/2608.13552) | [Access](https://github.com/hku-sail/PlayWorld) |
+| [145](#ref-145) | **Craftax** | Open-ended RL environment | Exploration, progression, and control | [Source](https://proceedings.mlr.press/v235/matthews24a.html) | [Access](https://github.com/MichaelTMatthews/Craftax) |
 
 <a id="checkpoints"></a>
 
@@ -510,14 +546,14 @@ These are selected, confirmed checkpoint entry points. Use the official reposito
 
 | Ref. | Model | Checkpoint Entry | Code | Selection Note |
 | --- | --- | --- | --- | --- |
-| [46](#ref-46) | **V-JEPA 2 / V-JEPA 2-AC** | [Encoder weights](https://huggingface.co/collections/facebook/v-jepa-2) / [2-AC weights](https://github.com/facebookresearch/vjepa2#v-jepa-2-ac) | [Code](https://github.com/facebookresearch/vjepa2) | The HF collection lists encoders/classification models; use the separate official 2-AC entry for the action-conditioned checkpoint. |
+| [50](#ref-50) | **V-JEPA 2 / V-JEPA 2-AC** | [Encoder weights](https://huggingface.co/collections/facebook/v-jepa-2) / [2-AC weights](https://github.com/facebookresearch/vjepa2#v-jepa-2-ac) | [Code](https://github.com/facebookresearch/vjepa2) | The HF collection lists encoders/classification models; use the separate official 2-AC entry for the action-conditioned checkpoint. |
 | [12](#ref-12) | **AdaWorld** | [Weights](https://huggingface.co/Little-Podi/AdaWorld) | [Code](https://github.com/Little-Podi/AdaWorld) | Latent-action world-model checkpoint. |
-| [20](#ref-20) | **TD-MPC2** | [Weights](https://www.tdmpc2.com/models) | [Code](https://github.com/nicklashansen/tdmpc2) | Official single-task and multi-task model catalogue. |
-| [57](#ref-57) | **RynnVLA-002** | [Weights](https://huggingface.co/Alibaba-DAMO-Academy/RynnVLA-002/tree/main/World_model_512/libero_goal) | [Code](https://github.com/alibaba-damo-academy/RynnVLA-002) | Linked entry is the world model for LIBERO-Goal; the same release also contains VLA and joint models. |
-| [60](#ref-60) | **LingBot-VA** | [Weights](https://huggingface.co/robbyant/lingbot-va-base) | [Code](https://github.com/Robbyant/lingbot-va) | Base checkpoint; task-specific post-training weights are separate. |
-| [65](#ref-65) | **Fast-WAM** | [Weights](https://huggingface.co/yuanty/fastwam) | [Code](https://github.com/yuantianyuan01/FastWAM) | Released checkpoints and normalization statistics; variants have different inference interfaces. |
-| [120](#ref-120) | **Oasis** | [Weights](https://huggingface.co/Etched/oasis-500m) | [Code](https://github.com/etched-ai/open-oasis) | Released 500M checkpoint; separate from the larger hosted demonstration. |
-| [70](#ref-70) | **WoVR** | [Weights](https://huggingface.co/collections/RLinf/wovr) | - | The supplied Hugging Face URL is a collection of WoVR model checkpoints, not a source-code repository. |
+| [21](#ref-21) | **TD-MPC2** | [Weights](https://www.tdmpc2.com/models) | [Code](https://github.com/nicklashansen/tdmpc2) | Official single-task and multi-task model catalogue. |
+| [64](#ref-64) | **RynnVLA-002** | [Weights](https://huggingface.co/Alibaba-DAMO-Academy/RynnVLA-002/tree/main/World_model_512/libero_goal) | [Code](https://github.com/alibaba-damo-academy/RynnVLA-002) | Linked entry is the world model for LIBERO-Goal; the same release also contains VLA and joint models. |
+| [67](#ref-67) | **LingBot-VA** | [Weights](https://huggingface.co/robbyant/lingbot-va-base) | [Code](https://github.com/Robbyant/lingbot-va) | Base checkpoint; task-specific post-training weights are separate. |
+| [73](#ref-73) | **Fast-WAM** | [Weights](https://huggingface.co/yuanty/fastwam) | [Code](https://github.com/yuantianyuan01/FastWAM) | Released checkpoints and normalization statistics; variants have different inference interfaces. |
+| [137](#ref-137) | **Oasis** | [Weights](https://huggingface.co/Etched/oasis-500m) | [Code](https://github.com/etched-ai/open-oasis) | Released 500M checkpoint; separate from the larger hosted demonstration. |
+| [78](#ref-78) | **WoVR** | [Weights](https://huggingface.co/collections/RLinf/wovr) | - | The supplied Hugging Face URL is a collection of WoVR model checkpoints, not a source-code repository. |
 
 **Pending release:** the [InternW0-Δ project page](https://internrobotics.github.io/InternW0-Delta/) lists its code and checkpoints as forthcoming on the check date. Other models may provide weights through their repositories; the table above is a selected index rather than an exhaustive availability claim.
 
@@ -540,32 +576,36 @@ This cross-index follows the survey's complementary representation axis. A langu
 
 | Representation                  | Typical Interface                                                         | Representative References                                                 |
 | ------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Discrete actions                | Game buttons or finite control commands                                   | Genie [33], IRIS [40], DIAMOND [30]                                       |
-| Continuous controls             | Joint, end-effector, or other actuator-related controls                   | PlaNet [2], TD-MPC2 [35], DayDreamer [36]                                 |
-| Trajectories and waypoints      | Planned paths, subgoals, or control sequences                             | PIVOT-R [46], Vista [22], Drive-WM [23]                                   |
-| Language-conditioned interfaces | Task or goal instructions that condition prediction or action generation  | UniSim [18], RynnVLA-002 [50], OpenWAM [53]                               |
-| Latent actions                  | Learned transition variables inferred from observations                   | Genie [33], AdaWorld [34]                                                 |
-| Joint and agent-indexed actions | Concurrent interventions and agent-specific action streams                | Khora [64], γ-World [65]                                                  |
-| Plans and interaction latents   | Coordination-relevant future behavior or compressed local representations | Communicating Plans, Not Percepts [66], SeqWM [67], DMAWM [68], IWoL [69] |
+| Discrete actions                | Game buttons or finite control commands                                   | Genie [11](#ref-11), IRIS [45](#ref-45), DIAMOND [32](#ref-32) |
+| Continuous controls             | Joint, end-effector, or other actuator-related controls                   | PlaNet [2](#ref-2), TD-MPC2 [21](#ref-21), DayDreamer [39](#ref-39) |
+| Trajectories and waypoints      | Planned paths, subgoals, or control sequences                             | PIVOT-R [23](#ref-23), Vista [10](#ref-10), Drive-WM [9](#ref-9) |
+| Language-conditioned interfaces | Task or goal instructions that condition prediction or action generation  | UniSim [24](#ref-24), RynnVLA-002 [64](#ref-64), OpenWAM [69](#ref-69) |
+| Latent actions                  | Learned transition variables inferred from observations                   | Genie [11](#ref-11), AdaWorld [12](#ref-12) |
+| Joint and agent-indexed actions | Concurrent interventions and agent-specific action streams                | Khora [79](#ref-79), Gamma-World [80](#ref-80) |
+| Plans and interaction latents   | Coordination-relevant future behavior or compressed local representations | Communicating Plans, Not Percepts [15](#ref-15), SeqWM [13](#ref-13), DMAWM [14](#ref-14), IWoL [82](#ref-82) |
 
 <a id="challenges"></a>
 
 ## Challenges and Future Directions
 
-The survey discusses six connected directions: efficient edge deployment and real-time inference; generalization across environments, tasks, and embodiments; interpretable world representations and action decisions; physically grounded closed-loop interaction; safety, uncertainty, and failure recovery; and multi-agent collaborative world models.
+Section V discusses four connected directions: efficient and physically grounded interaction; generalization and interpretability; uncertainty, safety, and recovery; and multi-agent world modeling.
 
 | Ref. | Year | Venue / Type | Model / Work | Paper / Report | Project | Code |
 | --- | --- | --- | --- | --- | --- | --- |
-| [131](#ref-131) | 2026 | arXiv | **XeWorld** | [Xeworld: can actionconditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799) | - | - |
-| [129](#ref-129) | 2026 | CVPR | **RehearseVLA** | [Rehearsevla: simulated post-training for vlas with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html) | - | - |
-| [130](#ref-130) | 2026 | arXiv | **WorldSample** | [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1) | - | - |
-| [132](#ref-132) | 2026 | arXiv | **Embodied AI Safety Survey** | [Safety in embodied ai: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900) | - | - |
-| [52](#ref-52) | 2026 | arXiv | **Planning Limits of Latent World Models** | [The planning limits of latent world models](https://arxiv.org/abs/2609.39235) | - | - |
+| [149](#ref-149) | 2026 | arXiv | **XeWorld** | [Xeworld: can actionconditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799) | - | - |
+| [147](#ref-147) | 2026 | CVPR | **RehearseVLA** | [Rehearsevla: simulated post-training for vlas with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html) | - | - |
+| [148](#ref-148) | 2026 | arXiv | **WorldSample** | [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1) | - | - |
+| [150](#ref-150) | 2026 | arXiv | **Embodied AI Safety Survey** | [Safety in embodied ai: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900) | - | - |
+| [57](#ref-57) | 2026 | arXiv | **Planning Limits of Latent World Models** | [The planning limits of latent world models](https://arxiv.org/abs/2609.39235) | - | - |
+| [146](#ref-146) | 2024 | CVPR | **NeRF2Physics** | [Physical Property Understanding from Language-Embedded Feature Fields](https://openaccess.thecvf.com/content/CVPR2024/html/Zhai_Physical_Property_Understanding_from_Language-Embedded_Feature_Fields_CVPR_2024_paper.html) | [Project](https://ajzhai.github.io/NeRF2Physics/) | [Code](https://github.com/ajzhai/NeRF2Physics) |
+
 
 
 <a id="reference-index"></a>
 
 ## Reference Index
+
+The bibliography contains **150 numbered entries**, not necessarily 150 distinct works. In particular, M3 [49](#ref-49) and Simulus [138](#ref-138) share arXiv:2502.11537 under different titles/versions; both entries are retained to match the manuscript.
 
 <a id="ref-1"></a>
 
@@ -581,11 +621,11 @@ The survey discusses six connected directions: efficient edge deployment and rea
 
 <a id="ref-4"></a>
 
-**[4] MuZero** (2020, Nature). [Mastering atari, go, chess and shogi by planning with a learned model](https://www.nature.com/articles/s41586-020-03051-4).
+**[4] MuZero** (2020, Nature). [Mastering Atari, Go, chess and shogi by planning with a learned model](https://www.nature.com/articles/s41586-020-03051-4).
 
 <a id="ref-5"></a>
 
-**[5] World Models** (2018, NeurIPS). [Recurrent World Models Facilitate Policy Evolution](https://arxiv.org/abs/1803.10122).
+**[5] World Models** (2018, NeurIPS). [Recurrent world models facilitate policy evolution](https://arxiv.org/abs/1803.10122).
 
 <a id="ref-6"></a>
 
@@ -597,7 +637,7 @@ The survey discusses six connected directions: efficient edge deployment and rea
 
 <a id="ref-8"></a>
 
-**[8] RT-2** (2023, CoRL). [Rt-2: Vision-language-action models transfer web knowledge to robotic control](https://proceedings.mlr.press/v229/zitkovich23a.html).
+**[8] RT-2** (2023, CoRL). [RT-2: Vision-language-action models transfer web knowledge to robotic control](https://proceedings.mlr.press/v229/zitkovich23a.html).
 
 <a id="ref-9"></a>
 
@@ -621,11 +661,11 @@ The survey discusses six connected directions: efficient edge deployment and rea
 
 <a id="ref-14"></a>
 
-**[14] DMAWM** (2026, ICML). [Learning disentangled multi-agent world model for decentralized control](https://proceedings.mlr.press/v306/xue26e.html).
+**[14] DMAWM** (2026, ICML). [Learning disentangled Multi-Agent world model for decentralized control](https://proceedings.mlr.press/v306/xue26e.html).
 
 <a id="ref-15"></a>
 
-**[15] Communicating Plans, Not Percepts** (2025, Report / preprint). [Communicating plans, not percepts: Scalable multi-agent coordination with embodied world models](https://openreview.net/forum?id=yKmzcP83II).
+**[15] Communicating Plans, Not Percepts** (2025, Report / preprint). [Communicating plans, not percepts: Scalable Multi-Agent coordination with embodied world models](https://openreview.net/forum?id=yKmzcP83II).
 
 <a id="ref-16"></a>
 
@@ -641,459 +681,531 @@ The survey discusses six connected directions: efficient edge deployment and rea
 
 <a id="ref-19"></a>
 
-**[19] Dreamer** (2020, ICLR). [Dream to control: Learning behaviors by latent imagination](https://openreview.net/forum?id=S1lOTC4tDS).
+**[19] Sora Technical Report** (2024, Technical report). [Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/).
 
 <a id="ref-20"></a>
 
-**[20] TD-MPC2** (2024, ICLR). [TD-MPC2: scalable, robust world models for continuous control](https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html).
+**[20] Dreamer** (2020, ICLR). [Dream to control: Learning behaviors by latent imagination](https://openreview.net/forum?id=S1lOTC4tDS).
 
 <a id="ref-21"></a>
 
-**[21] DreamX-Phi 1.0** (2026, arXiv). [DreamX-Phi 1.0: action-conditioned video world model for robotic manipulation](https://arxiv.org/abs/2608.13489).
+**[21] TD-MPC2** (2024, ICLR). [TD-MPC2: scalable, robust world models for continuous control](https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html).
 
 <a id="ref-22"></a>
 
-**[22] PIVOT-R** (2024, NeurIPS). [Pivot-r: primitive-driven waypoint-aware world model for robotic manipulation](https://proceedings.neurips.cc/paper_files/paper/2024/file/6164b6e5352c139e9ddc1a98c09e4e4a-Paper-Conference.pdf).
+**[22] DreamX-Phi 1.0** (2026, arXiv). [DreamX-Phi 1.0: action-conditioned video world model for robotic manipulation](https://arxiv.org/abs/2608.13489).
 
 <a id="ref-23"></a>
 
-**[23] UniSim** (2024, ICLR). [Learning interactive real-world simulators](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c4d66eae503694424123b93ac0fbaf17-Abstract-Conference.html).
+**[23] PIVOT-R** (2024, NeurIPS). [Pivot-r: primitive-driven waypoint-aware world model for robotic manipulation](https://proceedings.neurips.cc/paper_files/paper/2024/file/6164b6e5352c139e9ddc1a98c09e4e4a-Paper-Conference.pdf).
 
 <a id="ref-24"></a>
 
-**[24] GWM** (2025, ICCV). [GWM: towards scalable Gaussian world models for robotic manipulation](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_GWM_Towards_Scalable_Gaussian_World_Models_for_Robotic_Manipulation_ICCV_2025_paper.html).
+**[24] UniSim** (2024, ICLR). [Learning interactive real-world simulators](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c4d66eae503694424123b93ac0fbaf17-Abstract-Conference.html).
 
 <a id="ref-25"></a>
 
-**[25] Interactive Video World Models** (2025, NeurIPS). [Learning world models for interactive video generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html).
+**[25] GWM** (2025, ICCV). [GWM: towards scalable Gaussian world models for robotic manipulation](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_GWM_Towards_Scalable_Gaussian_World_Models_for_Robotic_Manipulation_ICCV_2025_paper.html).
 
 <a id="ref-26"></a>
 
-**[26] Genie 2** (2024, Report / preprint). [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/).
+**[26] Interactive Video World Models** (2025, NeurIPS). [Learning world models for interactive video generation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e32310c3acb058d563a6a9e54d0e9000-Abstract-Conference.html).
 
 <a id="ref-27"></a>
 
-**[27] UniSim (Sensor Simulation)** (-, Unresolved). -.
+**[27] Genie 2** (2024, Report / preprint). [Genie 2: A large-scale foundation world model](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/).
 
 <a id="ref-28"></a>
 
-**[28] CausalWM** (2026, arXiv). [CausalWM: causal chain-of-thought reasoning for embodied world model](https://arxiv.org/abs/2609.23184).
+**[28] UniSim (Sensor Simulation)** (-, Unresolved). -.
 
 <a id="ref-29"></a>
 
-**[29] Infinite Worlds** (2026, arXiv). [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534).
+**[29] CausalWM** (2026, arXiv). [CausalWM: causal chain-of-thought reasoning for embodied world model](https://arxiv.org/abs/2609.23184).
 
 <a id="ref-30"></a>
 
-**[30] Cosmos** (2025, arXiv). [Cosmos world foundation model platform for physical AI](https://arxiv.org/abs/2501.03575v1).
+**[30] Infinite Worlds** (2026, arXiv). [Infinite worlds with versatile interactions](https://arxiv.org/abs/2607.07534).
 
 <a id="ref-31"></a>
 
-**[31] DIAMOND** (2024, NeurIPS). [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html).
+**[31] Cosmos** (2025, arXiv). [Cosmos world foundation model platform for physical AI](https://arxiv.org/abs/2501.03575v1).
 
 <a id="ref-32"></a>
 
-**[32] iVideoGPT** (2024, NeurIPS). [iVideoGPT: interactive VideoGPTs are scalable world models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html).
+**[32] DIAMOND** (2024, NeurIPS). [Diffusion for world modeling: Visual details matter in Atari](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html).
 
 <a id="ref-33"></a>
 
-**[33] SAMPO** (2025, NeurIPS). [SAMPO: scale-wise autoregression with motion prompt for generative world models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/829609778426c334d005d5ab235c2301-Abstract-Conference.html).
+**[33] iVideoGPT** (2024, NeurIPS). [iVideoGPT: interactive VideoGPTs are scalable world models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html).
 
 <a id="ref-34"></a>
 
-**[34] DeepVerse** (2025, arXiv). [DeepVerse: 4D autoregressive video generation as a world model](https://arxiv.org/abs/2506.01103v1).
+**[34] SAMPO** (2025, NeurIPS). [SAMPO: scale-wise autoregression with motion prompt for generative world models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/829609778426c334d005d5ab235c2301-Abstract-Conference.html).
 
 <a id="ref-35"></a>
 
-**[35] RynnWorld-Teleop** (2026, arXiv). [RynnWorld-Teleop: an action-conditioned world model for digital teleoperation](https://arxiv.org/abs/2607.06558).
+**[35] DeepVerse** (2025, arXiv). [DeepVerse: 4D autoregressive video generation as a world model](https://arxiv.org/abs/2506.01103v1).
 
 <a id="ref-36"></a>
 
-**[36] Transferable Dynamics Priors** (2026, ECCV). [Learning transferable dynamics priors from action to world modeling](https://arxiv.org/abs/2606.29501).
+**[36] VerseCrafter** (2026, CVPR). [VerseCrafter: Dynamic realistic video world model with 4D geometric control](https://arxiv.org/abs/2601.05138).
 
 <a id="ref-37"></a>
 
-**[37] DayDreamer** (2023, CoRL). [DayDreamer: world models for physical robot learning](https://proceedings.mlr.press/v205/wu23c.html).
+**[37] RynnWorld-Teleop** (2026, arXiv). [RynnWorld-Teleop: an action-conditioned world model for digital teleoperation](https://arxiv.org/abs/2607.06558).
 
 <a id="ref-38"></a>
 
-**[38] DreamerV2** (2021, ICLR). [Mastering atari with discrete world models](https://openreview.net/forum?id=0oabwyZbOu).
+**[38] Transferable Dynamics Priors** (2026, ECCV). [Learning transferable dynamics priors from action to world modeling](https://arxiv.org/abs/2606.29501).
 
 <a id="ref-39"></a>
 
-**[39] DreamerV3** (2025, Nature). [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2).
+**[39] DayDreamer** (2023, CoRL). [DayDreamer: world models for physical robot learning](https://proceedings.mlr.press/v205/wu23c.html).
 
 <a id="ref-40"></a>
 
-**[40] DINO-WM** (2025, ICML). [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html).
+**[40] DreamerV2** (2021, ICLR). [Mastering atari with discrete world models](https://openreview.net/forum?id=0oabwyZbOu).
 
 <a id="ref-41"></a>
 
-**[41] SOLD** (2025, ICML). [SOLD: slot object-centric latent dynamics models for relational manipulation learning from pixels](https://proceedings.mlr.press/v267/mosbach25a.html).
+**[41] DreamerV3** (2025, Nature). [Mastering diverse control tasks through world models](https://www.nature.com/articles/s41586-025-08744-2).
 
 <a id="ref-42"></a>
 
-**[42] IRIS** (2023, ICLR). [Transformers are Sample-Efficient World Models](https://openreview.net/forum?id=vhFu1Acb0xb).
+**[42] DINO-WM** (2025, ICML). [DINO-WM: world models on pre-trained visual features enable zero-shot planning](https://proceedings.mlr.press/v267/zhou25t.html).
 
 <a id="ref-43"></a>
 
-**[43] STORM** (2023, NeurIPS). [STORM: efficient stochastic transformer based world models for reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract.html).
+**[43] SOLD** (2025, ICML). [SOLD: slot object-centric latent dynamics models for relational manipulation learning from pixels](https://proceedings.mlr.press/v267/mosbach25a.html).
 
 <a id="ref-44"></a>
 
-**[44] TWISTER** (2025, ICLR). [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html).
+**[44] FOCUS** (2025, Frontiers in Neurorobotics). [Focus: object-centric world models for robotic manipulation](https://doi.org/10.3389/fnbot.2025.1585386).
 
 <a id="ref-45"></a>
 
-**[45] Drama** (2025, ICLR). [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html).
+**[45] IRIS** (2023, ICLR). [Transformers are sampleefficient world models](https://openreview.net/forum?id=vhFu1Acb0xb).
 
 <a id="ref-46"></a>
 
-**[46] V-JEPA 2 / V-JEPA 2-AC** (2025, arXiv). [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1).
+**[46] STORM** (2023, NeurIPS). [STORM: efficient stochastic transformer based world models for reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/5647763d4245b23e6a1cb0a8947b38c9-Abstract.html).
 
 <a id="ref-47"></a>
 
-**[47] 4DWorldBench** (2026, CVPR). [4dworldbench: a comprehensive evaluation framework for 3d/4d world generation models](https://arxiv.org/abs/2511.19836).
+**[47] TWISTER** (2025, ICLR). [Learning transformer-based world models with contrastive predictive coding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/148c0aeea1c5da82f4fa86a09d4190da-Abstract-Conference.html).
 
 <a id="ref-48"></a>
 
-**[48] TD-MPC** (2022, ICML). [Temporal difference learning for model predictive control](https://proceedings.mlr.press/v162/hansen22a.html).
+**[48] Drama** (2025, ICLR). [Drama: mamba-enabled model-based reinforcement learning is sample and parameter efficient](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bc968adbdff4a2551649d464b83f264a-Abstract-Conference.html).
 
 <a id="ref-49"></a>
 
-**[49] JEPA-WMs** (2026, TMLR). [What drives success in physical planning with joint-embedding predictive world models?](https://arxiv.org/abs/2512.24497).
+**[49] M3** (2025, arXiv). [M3: A modular world model over streams of tokens](https://arxiv.org/abs/2502.11537).
 
 <a id="ref-50"></a>
 
-**[50] AdaJEPA** (2026, arXiv). [Adajepa: An adaptive latent world model](https://arxiv.org/abs/2606.32026).
+**[50] V-JEPA 2 / V-JEPA 2-AC** (2025, arXiv). [V-JEPA 2: self-supervised video models enable understanding, prediction and planning](https://arxiv.org/abs/2506.09985v1).
 
 <a id="ref-51"></a>
 
-**[51] LeWorldModel** (2026, arXiv). [Leworldmodel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312).
+**[51] 4DWorldBench** (2026, CVPR). [4DWorldBench: a comprehensive evaluation framework for 3D/4D world generation models](https://arxiv.org/abs/2511.19836).
 
 <a id="ref-52"></a>
 
-**[52] Planning Limits of Latent World Models** (2026, arXiv). [The planning limits of latent world models](https://arxiv.org/abs/2609.39235).
+**[52] TD-MPC** (2022, ICML). [Temporal difference learning for model predictive control](https://proceedings.mlr.press/v162/hansen22a.html).
 
 <a id="ref-53"></a>
 
-**[53] DreamGen** (2025, arXiv). [Dreamgen: Unlocking generalization in robot learning through video world models](https://arxiv.org/abs/2505.12705).
+**[53] JEPA-WMs** (2026, TMLR). [What drives success in physical planning with Joint-Embedding predictive world models?](https://arxiv.org/abs/2512.24497).
 
 <a id="ref-54"></a>
 
-**[54] Dream2Flow** (2026, ICRA). [Dream2flow: Bridging video generation and open-world manipulation with 3d object flow](https://doi.org/10.1109/ICRA57385.2026.11697043).
+**[54] AdaJEPA** (2026, arXiv). [AdaJEPA: An adaptive latent world model](https://arxiv.org/abs/2606.32026).
 
 <a id="ref-55"></a>
 
-**[55] WMPO** (2025, arXiv). [Wmpo: world model-based policy optimization for vision-language-action models](https://arxiv.org/abs/2511.09515).
+**[55] LeWorldModel** (2026, arXiv). [LeWorldModel: stable end-to-end joint-embedding predictive architecture from pixels](https://arxiv.org/abs/2603.19312).
 
 <a id="ref-56"></a>
 
-**[56] MoSim** (2025, CVPR). [Neural motion simulator pushing the limit of world models in reinforcement learning](https://arxiv.org/abs/2504.07095).
+**[56] MoWM** (2026, arXiv). [MoWM: mixture-of-world-models for embodied planning via latent-to-pixel feature modulation](https://arxiv.org/abs/2509.21797).
 
 <a id="ref-57"></a>
 
-**[57] RynnVLA-002** (2025, arXiv). [Rynnvla-002: a unified vision-language-action and world model](https://arxiv.org/abs/2511.17502).
+**[57] Planning Limits of Latent World Models** (2026, arXiv). [The planning limits of latent world models](https://arxiv.org/abs/2609.39235).
 
 <a id="ref-58"></a>
 
-**[58] τ0-WM** (2026, arXiv). [τ0-WM: A Unified Video-Action World Model for Robotic Manipulation](https://arxiv.org/abs/2606.01027).
+**[58] DreamGen** (2025, arXiv). [DreamGen: Unlocking generalization in robot learning through video world models](https://arxiv.org/abs/2505.12705).
 
 <a id="ref-59"></a>
 
-**[59] Motus** (2026, CVPR). [Motus: A unified latent action world model](https://arxiv.org/abs/2512.13030).
+**[59] Dream2Flow** (2026, ICRA). [Dream2Flow: Bridging video generation and Open-World manipulation with 3D object flow](https://doi.org/10.1109/ICRA57385.2026.11697043).
 
 <a id="ref-60"></a>
 
-**[60] LingBot-VA** (2026, arXiv). [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998).
+**[60] WMPO** (2025, arXiv). [WMPO: world model-based policy optimization for vision-language-action models](https://arxiv.org/abs/2511.09515).
 
 <a id="ref-61"></a>
 
-**[61] OpenWAM** (2026, arXiv). [Openwam: an open, modular exploration towards systematic world-action model pretraining](https://arxiv.org/abs/2609.07398).
+**[61] MoSim** (2025, CVPR). [Neural motion simulator pushing the limit of world models in reinforcement learning](https://arxiv.org/abs/2504.07095).
 
 <a id="ref-62"></a>
 
-**[62] ABot-M0.5** (2026, arXiv). [Abot-m0.5: unified mobility-and-manipulation world action model](https://arxiv.org/abs/2607.00678).
+**[62] NORA-1.5** (2025, arXiv). [NORA-1.5: a vision-language-action model trained using world model- and action-based preference rewards](https://arxiv.org/abs/2511.14659v1).
 
 <a id="ref-63"></a>
 
-**[63] LiLa-WAM** (2026, arXiv). [LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation](https://arxiv.org/abs/2608.03701).
+**[63] WorldVLA** (2025, arXiv). [Worldvla: towards autoregressive action world model](https://arxiv.org/abs/2506.21539).
 
 <a id="ref-64"></a>
 
-**[64] InternW0-Δ** (2026, arXiv). [InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394).
+**[64] RynnVLA-002** (2025, arXiv). [RynnVLA-002: a unified vision-language-action and world model](https://arxiv.org/abs/2511.17502).
 
 <a id="ref-65"></a>
 
-**[65] Fast-WAM** (2026, arXiv). [Fast-wam: do world action models need test-time future imagination?](https://arxiv.org/abs/2603.16666).
+**[65] τ0-WM** (2026, arXiv). [τ 0-WM: a unified video-action world model for robotic manipulation](https://arxiv.org/abs/2606.01027).
 
 <a id="ref-66"></a>
 
-**[66] Feedback World Model** (2026, arXiv). [Feedback world model enables precise guidance of diffusion policy](https://arxiv.org/abs/2605.15705).
+**[66] Motus** (2026, CVPR). [Motus: A unified latent action world model](https://arxiv.org/abs/2512.13030).
 
 <a id="ref-67"></a>
 
-**[67] AdaWM** (2025, ICLR). [Adawm: Adaptive world model based planning for autonomous driving](https://proceedings.iclr.cc/paper_files/paper/2025/file/d4c745dcbaf8ef0d7e145754e31b1516-Paper-Conference.pdf).
+**[67] LingBot-VA** (2026, arXiv). [Causal world modeling for robot control](https://arxiv.org/abs/2601.21998).
 
 <a id="ref-68"></a>
 
-**[68] VLAW** (2026, arXiv). [Vlaw: iterative co-improvement of vision-language-action policy and world model](https://arxiv.org/abs/2602.12063).
+**[68] LingBot-VA 2.0** (2026, arXiv). [Native video-action pretraining for generalizable robot control](https://arxiv.org/abs/2607.08639).
 
 <a id="ref-69"></a>
 
-**[69] World-VLA-Loop** (2026, arXiv). [World-vla-loop: closed-loop learning of video world model and vla policy](https://arxiv.org/abs/2602.06508).
+**[69] OpenWAM** (2026, arXiv). [OpenW AM: an open, modular exploration towards systematic world-action model pretraining](https://arxiv.org/abs/2609.07398).
 
 <a id="ref-70"></a>
 
-**[70] WoVR** (2026, arXiv). [Wovr: world models as reliable simulators for post-training vla policies with rl](https://arxiv.org/abs/2602.13977).
+**[70] ABot-M0.5** (2026, arXiv). [ABot-M0.5: unified mobility-and-manipulation world action model](https://arxiv.org/abs/2607.00678).
 
 <a id="ref-71"></a>
 
-**[71] Khora** (2026, arXiv). [Population-Scalable Multi-Agent World Modeling](https://arxiv.org/abs/2608.08600).
+**[71] LiLa-WAM** (2026, arXiv). [LiLa-W AM: lightweight latent reasoning world-action model for robotic manipulation](https://arxiv.org/abs/2608.03701).
 
 <a id="ref-72"></a>
 
-**[72] γ-World** (2026, arXiv). [Gamma-world: generative multi-agent world modeling beyond two players](https://arxiv.org/abs/2605.28816).
+**[72] InternW0-Δ** (2026, arXiv). [InternW0-δ: a world action model bridging predictive dynamics and actions with 20K+ hours of open data](https://arxiv.org/abs/2609.31394).
 
 <a id="ref-73"></a>
 
-**[73] ME-World** (2026, arXiv). [Multi-agent egocentric world model with fine-grained embodied interaction](https://arxiv.org/abs/2610.12299).
+**[73] Fast-WAM** (2026, arXiv). [Fast-W AM: do world action models need test-time future imagination?](https://arxiv.org/abs/2603.16666).
 
 <a id="ref-74"></a>
 
-**[74] IWoL** (2025, Report / preprint). [Learning to interact in world latent for team coordination](https://arxiv.org/abs/2509.25550).
+**[74] Feedback World Model** (2026, arXiv). [Feedback world model enables precise guidance of diffusion policy](https://arxiv.org/abs/2605.15705).
 
 <a id="ref-75"></a>
 
-**[75] MARS / CoVLA** (2026, arXiv). [Advances and innovations in the multi-agent robotic system (mars) challenge](https://arxiv.org/abs/2601.18733).
+**[75] AdaWM** (2025, ICLR). [AdaWM: Adaptive world model based planning for autonomous driving](https://proceedings.iclr.cc/paper_files/paper/2025/file/d4c745dcbaf8ef0d7e145754e31b1516-Paper-Conference.pdf).
 
 <a id="ref-76"></a>
 
-**[76] Ego4D** (2022, CVPR). [Ego4d: around the world in 3,000 hours of egocentric video](https://arxiv.org/abs/2110.07058).
+**[76] VLAW** (2026, arXiv). [Vlaw: iterative co-improvement of vision-language-action policy and world model](https://arxiv.org/abs/2602.12063).
 
 <a id="ref-77"></a>
 
-**[77] EgoDex** (2025, arXiv). [Egodex: learning dexterous manipulation from large-scale egocentric video](https://arxiv.org/abs/2505.11709).
+**[77] World-VLA-Loop** (2026, arXiv). [World-vlaloop: closed-loop learning of video world model and vla policy](https://arxiv.org/abs/2602.06508).
 
 <a id="ref-78"></a>
 
-**[78] EPIC-KITCHENS-100** (2022, IJCV). [Rescaling egocentric vision: collection, pipeline and challenges for epic-kitchens-100](https://doi.org/10.1007/s11263-021-01531-2).
+**[78] WoVR** (2026, arXiv). [Wovr: world models as reliable simulators for posttraining vla policies with rl](https://arxiv.org/abs/2602.13977).
 
 <a id="ref-79"></a>
 
-**[79] Ego-Exo4D** (2024, CVPR). [Ego-exo4d: understanding skilled human activity from first- and third-person perspectives](https://arxiv.org/abs/2311.18259).
+**[79] Khora** (2026, arXiv). [Population-scalable multi-agent world modeling](https://arxiv.org/abs/2608.08600).
 
 <a id="ref-80"></a>
 
-**[80] HOI4D** (2022, CVPR). [HOI4D: A 4D Egocentric Dataset for Category-Level Human-Object Interaction](https://arxiv.org/abs/2203.01577).
+**[80] γ-World** (2026, arXiv). [Gamma-world: generative multi-agent world modeling beyond two players](https://arxiv.org/abs/2605.28816).
 
 <a id="ref-81"></a>
 
-**[81] Xperience-10M** (2026, Report / preprint). [Xperience-10m: the largest human xperience dataset](https://ropedia.com/blog/20260316_xperience_10m).
+**[81] ME-World** (2026, arXiv). [Multi-Agent egocentric world model with FineGrained embodied interaction](https://arxiv.org/abs/2610.12299).
 
 <a id="ref-82"></a>
 
-**[82] EgoLive** (2026, arXiv). [Egolive: a large-scale egocentric dataset from real-world human tasks](https://arxiv.org/abs/2604.23570).
+**[82] IWoL** (2025, Report / preprint). [Learning to interact in world latent for team coordination](https://arxiv.org/abs/2509.25550).
 
 <a id="ref-83"></a>
 
-**[83] EgoLife** (2025, CVPR). [Egolife: towards egocentric life assistant](https://arxiv.org/abs/2503.03803).
+**[83] MARS / CoVLA** (2026, arXiv). [Advances and innovations in the multi-agent robotic system (mars) challenge](https://arxiv.org/abs/2601.18733).
 
 <a id="ref-84"></a>
 
-**[84] Kairos** (2026, arXiv). [Kairos: A regret-aware native world-action model stack for physical ai](https://arxiv.org/abs/2606.16533).
+**[84] Ego4D** (2022, CVPR). [Ego4D: around the world in 3,000 hours of egocentric video](https://arxiv.org/abs/2110.07058).
 
 <a id="ref-85"></a>
 
-**[85] Cosmos 3** (2026, Report / preprint). [Nvidia launches cosmos 3, the open frontier foundation model for physical ai](https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai).
+**[85] EgoDex** (2025, arXiv). [EgoDex: learning dexterous manipulation from large-scale egocentric video](https://arxiv.org/abs/2505.11709).
 
 <a id="ref-86"></a>
 
-**[86] Qwen-RobotWorld** (2026, arXiv). [Qwen-robotworld technical report: Unifying embodied world modeling through language-conditioned video generation](https://arxiv.org/abs/2606.17030).
+**[86] EPIC-KITCHENS-100** (2022, IJCV). [Rescaling egocentric vision: collection, pipeline and challenges for epic-kitchens-100](https://doi.org/10.1007/s11263-021-01531-2).
 
 <a id="ref-87"></a>
 
-**[87] Xiaomi-Robotics-U0** (2026, arXiv). [Xiaomi-robotics-u0: Unified embodied synthesis with world foundation model](https://arxiv.org/abs/2607.11643).
+**[87] Ego-Exo4D** (2024, CVPR). [Ego-Exo4D: understanding skilled human activity from first- and third-person perspectives](https://arxiv.org/abs/2311.18259).
 
 <a id="ref-88"></a>
 
-**[88] GigaWorld-0** (2025, arXiv). [Gigaworld-0: world models as data engine to empower embodied ai](https://arxiv.org/abs/2511.19861).
+**[88] HOI4D** (2022, CVPR). [Hoi4d: a 4d egocentric dataset for category-level humanobject interaction](https://arxiv.org/abs/2203.01577).
 
 <a id="ref-89"></a>
 
-**[89] Magic-W0** (2026, arXiv). [Magic-W0: A Structured World-Action Foundation Model for Physical Intelligence](https://arxiv.org/abs/2609.39870).
+**[89] Xperience-10M** (2026, Report / preprint). [Xperience-10M: the largest human Xperience dataset](https://ropedia.com/blog/20260316_xperience_10m).
 
 <a id="ref-90"></a>
 
-**[90] InternW0** (2026, arXiv). [Internw0: A foundational physical world model for efficient real-world interactions](https://arxiv.org/abs/2609.27656).
+**[90] EgoLive** (2026, arXiv). [Egolive: a large-scale egocentric dataset from real-world human tasks](https://arxiv.org/abs/2604.23570).
 
 <a id="ref-91"></a>
 
-**[91] GR00T N1.5** (2025, Report / preprint). [Gr00t n1.5: an improved open foundation model for generalist humanoid robots](https://research.nvidia.com/labs/gear/gr00t-n1_5/).
+**[91] EgoLife** (2025, CVPR). [Egolife: towards egocentric life assistant](https://arxiv.org/abs/2503.03803).
 
 <a id="ref-92"></a>
 
-**[92] GE-Sim 2.0** (2026, arXiv). [Ge-sim 2.0: a roadmap towards comprehensive closed-loop video world simulators for robotic manipulation](https://arxiv.org/abs/2605.27491).
+**[92] Kairos** (2026, arXiv). [Kairos: A regret-aware native world-action model stack for physical ai](https://arxiv.org/abs/2606.16533).
 
 <a id="ref-93"></a>
 
-**[93] BWM** (2026, arXiv). [Bwm: a low-cost high-fidelity world simulator for robot learning](https://arxiv.org/abs/2607.29302).
+**[93] RLVR-World** (2025, NeurIPS). [RLVR-World: training world models with reinforcement learning](https://arxiv.org/abs/2505.13934).
 
 <a id="ref-94"></a>
 
-**[94] FlowDreamer** (2026, RA-L). [Flowdreamer: a rgb-d world model with flow-based motion representations for robot manipulation](https://arxiv.org/abs/2505.10075).
+**[94] Cosmos 3** (2026, Report / preprint). [NVIDIA launches Cosmos 3, the open frontier foundation model for physical AI](https://nvidianews.nvidia.com/news/nvidia-launches-cosmos-3-the-open-frontier-foundation-model-for-physical-ai).
 
 <a id="ref-95"></a>
 
-**[95] WristWorld** (2025, arXiv). [Wristworld: generating wrist-views via 4d world models for robotic manipulation](https://arxiv.org/abs/2510.07313).
+**[95] Qwen-RobotWorld** (2026, arXiv). [Qwen-robotworld technical report: Unifying embodied world modeling through language-conditioned video generation](https://arxiv.org/abs/2606.17030).
 
 <a id="ref-96"></a>
 
-**[96] Dyn-O** (2025, NeurIPS). [Dyn-o: building structured world models with object-centric representations](https://proceedings.neurips.cc/paper_files/paper/2025/file/b03b9ec80fc599bb5161746edff0f322-Paper-Conference.pdf).
+**[96] Xiaomi-Robotics-U0** (2026, arXiv). [Xiaomi-robotics-u0: Unified embodied synthesis with world foundation model](https://arxiv.org/abs/2607.11643).
 
 <a id="ref-97"></a>
 
-**[97] WorldScape Policy 2.0** (2026, arXiv). [Worldscape policy 2.0: empowering steerable world action modeling with reasoning-augmented memory](https://arxiv.org/abs/2607.18840).
+**[97] GigaWorld-0** (2025, arXiv). [Gigaworld-0: world models as data engine to empower embodied ai](https://arxiv.org/abs/2511.19861).
 
 <a id="ref-98"></a>
 
-**[98] WorldArena** (2026, AI Open). [Worldarena: A unified benchmark for evaluating perception and functional utility of embodied world models](https://www.sciencedirect.com/science/article/pii/S2666651026000136).
+**[98] Magic-W0** (2026, arXiv). [Magic-w0: A structured world-action foundation model for physical intelligence](https://arxiv.org/abs/2609.39870).
 
 <a id="ref-99"></a>
 
-**[99] WorldArena 2.0** (2026, arXiv). [Worldarena 2.0: extending embodied world model benchmarking on modality, functionality and platform](https://arxiv.org/abs/2605.17912).
+**[99] InternW0** (2026, arXiv). [Internw0: A foundational physical world model for efficient real-world interactions](https://arxiv.org/abs/2609.27656).
 
 <a id="ref-100"></a>
 
-**[100] RoboChallenge** (2025, arXiv). [Robochallenge: large-scale real-robot evaluation of embodied policies](https://arxiv.org/abs/2510.17950).
+**[100] GR00T N1.5** (2025, Report / preprint). [GR00T N1.5: an improved open foundation model for generalist humanoid robots](https://research.nvidia.com/labs/gear/gr00t-n1_5/).
 
 <a id="ref-101"></a>
 
-**[101] RoboCasa365** (2026, ICLR). [Robocasa365: a large-scale simulation framework for training and benchmarking generalist robots](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html).
+**[101] GE-Sim 2.0** (2026, arXiv). [Ge-sim 2.0: a roadmap towards comprehensive closed-loop video world simulators for robotic manipulation](https://arxiv.org/abs/2605.27491).
 
 <a id="ref-102"></a>
 
-**[102] LIBERO-Plus** (2026, CVPR). [Libero-plus: a progressive robustness benchmark for visual-language-action models](https://www.openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html).
+**[102] BWM** (2026, arXiv). [Bwm: a low-cost high-fidelity world simulator for robot learning](https://arxiv.org/abs/2607.29302).
 
 <a id="ref-103"></a>
 
-**[103] RoboTwin 2.0** (2025, arXiv). [Robotwin 2.0: A scalable data generator and benchmark with strong domain randomization for robust bimanual robotic manipulation](https://arxiv.org/abs/2506.18088).
+**[103] FlowDreamer** (2026, RA-L). [Flowdreamer: a rgb-d world model with flow-based motion representations for robot manipulation](https://arxiv.org/abs/2505.10075).
 
 <a id="ref-104"></a>
 
-**[104] WorldModelBench** (2025, NeurIPS). [Worldmodelbench: judging video generation models as world models](https://arxiv.org/abs/2502.20694).
+**[104] WristWorld** (2025, arXiv). [Wristworld: generating wrist-views via 4d world models for robotic manipulation](https://arxiv.org/abs/2510.07313).
 
 <a id="ref-105"></a>
 
-**[105] Copilot4D** (2024, ICLR). [Copilot4d: Learning unsupervised world models for autonomous driving via discrete diffusion](https://proceedings.iclr.cc/paper_files/paper/2024/file/1d41343cf93afd6456db3d1820ce1a58-Paper-Conference.pdf).
+**[105] Dyn-O** (2025, NeurIPS). [Dyn-O: building structured world models with object-centric representations](https://proceedings.neurips.cc/paper_files/paper/2025/file/b03b9ec80fc599bb5161746edff0f322-Paper-Conference.pdf).
 
 <a id="ref-106"></a>
 
-**[106] UniWorld** (2023, arXiv). [Uniworld: autonomous driving pre-training via world models](https://arxiv.org/abs/2308.07234).
+**[106] WorldScape Policy 2.0** (2026, arXiv). [WorldScape policy 2.0: empowering steerable world action modeling with reasoning-augmented memory](https://arxiv.org/abs/2607.18840).
 
 <a id="ref-107"></a>
 
-**[107] DriveDreamer** (2024, ECCV). [DriveDreamer: towards real-world-driven world models for autonomous driving](https://mlanthology.org/eccv/2024/wang2024eccv-drivedreamer/).
+**[107] WorldArena** (2026, AI Open). [Worldarena: A unified benchmark for evaluating perception and functional utility of embodied world models](https://www.sciencedirect.com/science/article/pii/S2666651026000136).
 
 <a id="ref-108"></a>
 
-**[108] Alpamayo-R1** (2025, arXiv). [Alpamayo-r1: bridging reasoning and action prediction for generalizable autonomous driving in the long tail](https://arxiv.org/abs/2511.00088).
+**[108] WorldArena 2.0** (2026, arXiv). [WorldArena 2.0: extending embodied world model benchmarking on modality, functionality and platform](https://arxiv.org/abs/2605.17912).
 
 <a id="ref-109"></a>
 
-**[109] NVIDIA OmniDreams** (2026, arXiv). [Nvidia omnidreams: Real-time generative world model for closed-loop autonomous vehicle simulation](https://arxiv.org/abs/2606.03159).
+**[109] RoboChallenge** (2025, arXiv). [Robochallenge: large-scale real-robot evaluation of embodied policies](https://arxiv.org/abs/2510.17950).
 
 <a id="ref-110"></a>
 
-**[110] Waymo World Model** (2026, Report / preprint). [The waymo world model: A new frontier for autonomous driving simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/).
+**[110] RoboCasa365** (2026, ICLR). [Robocasa365: a large-scale simulation framework for training and benchmarking generalist robots](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html).
 
 <a id="ref-111"></a>
 
-**[111] Xiaomi Auto World Model** (2026, arXiv). [Xiaomi auto world model: A joint world model integrating reconstruction and generation for autonomous driving](https://arxiv.org/abs/2605.18137).
+**[111] LIBERO-Plus** (2026, CVPR). [Libero-plus: a progressive robustness benchmark for visual-language-action models](https://www.openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html).
 
 <a id="ref-112"></a>
 
-**[112] DrivingGen** (2026, ICLR). [Drivinggen: a comprehensive benchmark for generative video world models in autonomous driving](https://arxiv.org/abs/2601.01528).
+**[112] RoboTwin 2.0** (2025, arXiv). [Robotwin 2.0: A scalable data generator and benchmark with strong domain randomization for robust bimanual robotic manipulation](https://arxiv.org/abs/2506.18088).
 
 <a id="ref-113"></a>
 
-**[113] WorldLens** (2026, CVPR). [Worldlens: full-spectrum evaluations of driving world models in real world](https://arxiv.org/abs/2512.10958).
+**[113] WorldModelBench** (2025, NeurIPS). [WorldModelBench: judging video generation models as world models](https://arxiv.org/abs/2502.20694).
 
 <a id="ref-114"></a>
 
-**[114] CARLA Leaderboard 2.0** (2026, Report / preprint). [Evaluation criteria for the leaderboard 2.0](https://leaderboard.carla.org/evaluation_v2_0/).
+**[114] GAIA-1** (2023, arXiv). [GAIA-1: A generative world model for autonomous driving](https://arxiv.org/abs/2309.17080).
 
 <a id="ref-115"></a>
 
-**[115] nuPlan** (2022, arXiv). [nuPlan: A Closed-Loop ML-Based Planning Benchmark for Autonomous Vehicles](https://arxiv.org/abs/2106.11810).
+**[115] SceneDiffuser++** (2025, CVPR). [Scenediffuser++: city-scale traffic simulation via a generative world model](https://openaccess.thecvf.com/content/CVPR2025/html/Tan_SceneDiffuser_City-Scale_Traffic_Simulation_via_a_Generative_World_Model_CVPR_2025_paper.html).
 
 <a id="ref-116"></a>
 
-**[116] LingoQA** (2024, ECCV). [Lingoqa: visual question answering for autonomous driving](https://arxiv.org/abs/2312.14115).
+**[116] GaussianWorld** (2025, CVPR). [Gaussianworld: gaussian world model for streaming 3d occupancy prediction](https://arxiv.org/abs/2412.10373).
 
 <a id="ref-117"></a>
 
-**[117] nuScenes** (2020, CVPR). [nuscenes: A multimodal dataset for autonomous driving](https://arxiv.org/abs/1903.11027).
+**[117] OccWorld** (2024, ECCV). [Occworld: learning a 3d occupancy world model for autonomous driving](https://arxiv.org/abs/2311.16038).
 
 <a id="ref-118"></a>
 
-**[118] Waymo Open Motion Dataset** (2021, arXiv). [Large scale interactive motion forecasting for autonomous driving : The waymo open motion dataset](https://arxiv.org/abs/2104.10133).
+**[118] Copilot4D** (2024, ICLR). [Copilot4D: Learning unsupervised world models for autonomous driving via discrete diffusion](https://proceedings.iclr.cc/paper_files/paper/2024/file/1d41343cf93afd6456db3d1820ce1a58-Paper-Conference.pdf).
 
 <a id="ref-119"></a>
 
-**[119] GameNGen** (2025, ICLR). [Diffusion models are real-time game engines](https://arxiv.org/abs/2408.14837).
+**[119] UniWorld** (2023, arXiv). [Uniworld: autonomous driving pre-training via world models](https://arxiv.org/abs/2308.07234).
 
 <a id="ref-120"></a>
 
-**[120] Oasis** (2024, Report / preprint). [Oasis: a universe in a transformer](https://oasis-model.github.io/).
+**[120] DriveDreamer** (2024, ECCV). [DriveDreamer: towards real-world-driven world models for autonomous driving](https://mlanthology.org/eccv/2024/wang2024eccv-drivedreamer/).
 
 <a id="ref-121"></a>
 
-**[121] Simulus** (2026, arXiv). [Simulus: combining improvements in sample-efficient world model agents](https://arxiv.org/abs/2502.11537).
+**[121] LAW** (2025, ICLR). [Enhancing end-to-end autonomous driving with latent world model](https://proceedings.iclr.cc/paper_files/paper/2025/hash/6aa4967920e495e90aeeaa3acf18d019-Abstract-Conference.html).
 
 <a id="ref-122"></a>
 
-**[122] Genie 3** (2025, Report / preprint). [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/).
+**[122] Alpamayo-R1** (2025, arXiv). [Alpamayo-R1: bridging reasoning and action prediction for generalizable autonomous driving in the long tail](https://arxiv.org/abs/2511.00088).
 
 <a id="ref-123"></a>
 
-**[123] HY-World 2.0** (2026, arXiv). [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268).
+**[123] NVIDIA OmniDreams** (2026, arXiv). [Nvidia omnidreams: Real-time generative world model for closed-loop autonomous vehicle simulation](https://arxiv.org/abs/2606.03159).
 
 <a id="ref-124"></a>
 
-**[124] SimPLe** (2020, ICLR). [Model-Based Reinforcement Learning for Atari](https://arxiv.org/abs/1903.00374).
+**[124] Waymo World Model** (2026, Report / preprint). [The Waymo World Model: A new frontier for autonomous driving simulation](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/).
 
 <a id="ref-125"></a>
 
-**[125] iWorld-Bench** (2026, ICML). [iWorld-bench: A benchmark for interactive world models with a unified action generation framework](https://proceedings.mlr.press/v306/fang26l.html).
+**[125] Xiaomi Auto World Model** (2026, arXiv). [Xiaomi auto world model: A joint world model integrating reconstruction and generation for autonomous driving](https://arxiv.org/abs/2605.18137).
 
 <a id="ref-126"></a>
 
-**[126] WorldRoamBench** (2026, arXiv). [Worldroambench: an open-world benchmark for long-horizon stability of interactive world models](https://arxiv.org/abs/2606.31672).
+**[126] Occ3D** (2023, NeurIPS). [Occ3d: a large-scale 3d occupancy prediction benchmark for autonomous driving](https://arxiv.org/abs/2304.14365).
 
 <a id="ref-127"></a>
 
-**[127] PlayWorld** (2026, arXiv). [Playworld: benchmarking world models with agent players over long-horizon objectives](https://arxiv.org/abs/2608.13552).
+**[127] UniOcc** (2025, ICCV). [Uniocc: a unified benchmark for occupancy forecasting and prediction in autonomous driving](https://uniocc.github.io/).
 
 <a id="ref-128"></a>
 
-**[128] Craftax** (2024, ICML). [Craftax: a lightning-fast benchmark for open-ended reinforcement learning](https://proceedings.mlr.press/v235/matthews24a.html).
+**[128] DrivingGen** (2026, ICLR). [DrivingGen: a comprehensive benchmark for generative video world models in autonomous driving](https://arxiv.org/abs/2601.01528).
 
 <a id="ref-129"></a>
 
-**[129] RehearseVLA** (2026, CVPR). [Rehearsevla: simulated post-training for vlas with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html).
+**[129] WorldLens** (2026, CVPR). [WorldLens: full-spectrum evaluations of driving world models in real world](https://arxiv.org/abs/2512.10958).
 
 <a id="ref-130"></a>
 
-**[130] WorldSample** (2026, arXiv). [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1).
+**[130] CARLA Simulator** (2017, CoRL). [CARLA: an open urban driving simulator](https://proceedings.mlr.press/v78/dosovitskiy17a.html).
 
 <a id="ref-131"></a>
 
-**[131] XeWorld** (2026, arXiv). [Xeworld: can actionconditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799).
+**[131] CARLA Leaderboard 2.0** (2026, Report / preprint). [Evaluation criteria for the leaderboard 2.0](https://leaderboard.carla.org/evaluation_v2_0/).
 
 <a id="ref-132"></a>
 
-**[132] Embodied AI Safety Survey** (2026, arXiv). [Safety in embodied ai: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900).
+**[132] nuPlan** (2022, arXiv). [NuPlan: a closed-loop ML-based planning benchmark for autonomous vehicles](https://arxiv.org/abs/2106.11810).
+
+<a id="ref-133"></a>
+
+**[133] LingoQA** (2024, ECCV). [LingoQA: visual question answering for autonomous driving](https://arxiv.org/abs/2312.14115).
+
+<a id="ref-134"></a>
+
+**[134] nuScenes** (2020, CVPR). [nuScenes: A multimodal dataset for autonomous driving](https://arxiv.org/abs/1903.11027).
+
+<a id="ref-135"></a>
+
+**[135] Waymo Open Motion Dataset** (2021, arXiv). [Large scale interactive motion forecasting for autonomous driving : The waymo open motion dataset](https://arxiv.org/abs/2104.10133).
+
+<a id="ref-136"></a>
+
+**[136] GameNGen** (2025, ICLR). [Diffusion models are real-time game engines](https://arxiv.org/abs/2408.14837).
+
+<a id="ref-137"></a>
+
+**[137] Oasis** (2024, Report / preprint). [Oasis: a universe in a transformer](https://oasis-model.github.io/).
+
+<a id="ref-138"></a>
+
+**[138] Simulus** (2026, arXiv). [Simulus: combining improvements in sample-efficient world model agents](https://arxiv.org/abs/2502.11537).
+
+<a id="ref-139"></a>
+
+**[139] Genie 3** (2025, Report / preprint). [Genie 3: a new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/).
+
+<a id="ref-140"></a>
+
+**[140] HY-World 2.0** (2026, arXiv). [Hy-world 2.0: a multi-modal world model for reconstructing, generating, and simulating 3d worlds](https://arxiv.org/abs/2604.14268).
+
+<a id="ref-141"></a>
+
+**[141] SimPLe** (2020, ICLR). [Model-based reinforcement learning for Atari](https://arxiv.org/abs/1903.00374).
+
+<a id="ref-142"></a>
+
+**[142] iWorld-Bench** (2026, ICML). [iWorld-Bench: A benchmark for interactive world models with a unified action generation framework](https://proceedings.mlr.press/v306/fang26l.html).
+
+<a id="ref-143"></a>
+
+**[143] WorldRoamBench** (2026, arXiv). [WorldRoamBench: an open-world benchmark for long-horizon stability of interactive world models](https://arxiv.org/abs/2606.31672).
+
+<a id="ref-144"></a>
+
+**[144] PlayWorld** (2026, arXiv). [PlayWorld: benchmarking world models with agent players over long-horizon objectives](https://arxiv.org/abs/2608.13552).
+
+<a id="ref-145"></a>
+
+**[145] Craftax** (2024, ICML). [Craftax: a lightning-fast benchmark for open-ended reinforcement learning](https://proceedings.mlr.press/v235/matthews24a.html).
+
+<a id="ref-146"></a>
+
+**[146] NeRF2Physics** (2024, CVPR). [Physical Property Understanding from Language-Embedded Feature Fields](https://openaccess.thecvf.com/content/CVPR2024/html/Zhai_Physical_Property_Understanding_from_Language-Embedded_Feature_Fields_CVPR_2024_paper.html).
+
+<a id="ref-147"></a>
+
+**[147] RehearseVLA** (2026, CVPR). [RehearseVLA: simulated post-training for VLAs with physically-consistent world model](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html).
+
+<a id="ref-148"></a>
+
+**[148] WorldSample** (2026, arXiv). [Worldsample: closed-loop real-robot rl with world modelling](https://arxiv.org/abs/2607.02431v1).
+
+<a id="ref-149"></a>
+
+**[149] XeWorld** (2026, arXiv). [Xeworld: can action-conditioned world models generalize to unseen robot embodiments?](https://arxiv.org/abs/2608.05799).
+
+<a id="ref-150"></a>
+
+**[150] Embodied AI Safety Survey** (2026, arXiv). [Safety in embodied AI: a survey of risks, attacks, and defenses](https://arxiv.org/abs/2605.02900).
 
 <a id="contributing"></a>
 
@@ -1107,6 +1219,6 @@ Please keep multiple roles explicit, distinguish author implementations from thi
 
 ## Citation
 
-The companion survey is titled **Toward an Action-Centered Understanding of World Models: A Survey**. Its author list in `verse2.5` is Zhiqi Zhang, Tianyi Liu, Junjie Gao, Zhiwei Li, Tianyu Shen, Wenguan Wang, and Huaping Liu.
+The companion survey is titled **Toward an Action-Centered Understanding of World Models: A Survey**. Its author list in `verse3.5` is Zhiqi Zhang, Tianyi Liu, Junjie Gao, Zhiwei Li, Tianyu Shen, Kunfeng Wang, Wenguan Wang, and Huaping Liu.
 
 A public paper link and archival BibTeX entry can be added when available. No publication venue, acceptance announcement, DOI, or repository URL is implied by this resource collection.
