@@ -54,7 +54,7 @@ World models increasingly combine prediction, planning, control, and interaction
 ## Framework Overview
 <a id="fig-1"></a>
 
-![Figure 1: Survey organization and action-centric analytical framework](assets/figures/fig-01-survey-overview.png)
+![Figure 1: Survey organization and action-centric analytical framework](assets/figures/fig-01-survey-overeview.png)
 
 **Figure 1.** Overview of the action-centric analytical framework and the organization of this survey. Background concepts establish action role as the primary organizing axis and action representation as a complementary dimension. The framework connects action-conditioned dynamics modeling, action-oriented decision making, and action-mediated agent coordination to data sources, foundation and scenario-specific world models, and cross-cutting challenges and future directions.
 
