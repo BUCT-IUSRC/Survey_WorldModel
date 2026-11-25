@@ -1,0 +1,66 @@
+[
+  {
+    "figure": 1,
+    "source": "Fig2.pdf",
+    "pdf": "fig-01-survey-overview.pdf",
+    "png": "fig-01-survey-overview.png",
+    "width": 2400,
+    "height": 1333
+  },
+  {
+    "figure": 2,
+    "source": "Fig1.pdf",
+    "pdf": "fig-02-timeline.pdf",
+    "png": "fig-02-timeline.png",
+    "width": 2400,
+    "height": 1285
+  },
+  {
+    "figure": 3,
+    "source": "Fig3.pdf",
+    "pdf": "fig-03-action-centered-framework.pdf",
+    "png": "fig-03-action-centered-framework.png",
+    "width": 2400,
+    "height": 993
+  },
+  {
+    "figure": 4,
+    "source": "Fig4.pdf",
+    "pdf": "fig-04-dynamics-modeling.pdf",
+    "png": "fig-04-dynamics-modeling.png",
+    "width": 2400,
+    "height": 1285
+  },
+  {
+    "figure": 5,
+    "source": "Fig5.pdf",
+    "pdf": "fig-05-decision-architectures.pdf",
+    "png": "fig-05-decision-architectures.png",
+    "width": 2400,
+    "height": 1150
+  },
+  {
+    "figure": 6,
+    "source": "Fig6.pdf",
+    "pdf": "fig-06-agent-coordination.pdf",
+    "png": "fig-06-agent-coordination.png",
+    "width": 2400,
+    "height": 1285
+  },
+  {
+    "figure": 7,
+    "source": "World_Model_Survey_versefinal.pdf, page 13, diagram above Figure 7 caption",
+    "pdf": "fig-07-data-to-applications.pdf",
+    "png": "fig-07-data-to-applications.png",
+    "width": 2400,
+    "height": 1345
+  },
+  {
+    "figure": 8,
+    "source": "Fig8.pdf",
+    "pdf": "fig-08-research-themes.pdf",
+    "png": "fig-08-research-themes.png",
+    "width": 2400,
+    "height": 1957
+  }
+]
