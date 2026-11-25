@@ -11,7 +11,7 @@ Zhiqi Zhang, Tianyi Liu, Junjie Gao, Zhihan Fu, Sifan Xiang, Hanlin Kong, Jianzh
 
 World models increasingly combine prediction, planning, control, and interaction. This collection follows the final survey's three complementary, non-exclusive action functions: **action-conditioned dynamics modeling**, **action-oriented decision-making**, and **action-mediated agent coordination**. Taking action as a unifying thread, it connects architectural designs and functional purposes to downstream uses across robotics, autonomous driving, virtual interaction, and representative industrial systems and products.
 
-**Manuscript:** `World_Model_Survey_versefinal.pdf` · **References:** 157 · **Literature cutoff:** October 2026
+ **References:** 157 · **Literature cutoff:** October 2026
 
 ## Table of Contents
 
